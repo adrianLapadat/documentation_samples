@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Client Interface Overview | Oxygen Add-ons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/oxygen-theme.css">
+    <link rel="stylesheet" href="../../css/oxygen.css">
+    <link rel="stylesheet" href="../../css/notes.css">
+    <link rel="stylesheet" href="../../css/addons.css">
+    <link rel="stylesheet" href="../../css/extra.css">
+  </head>
+  <body class="wh_topic_page frmBody"><a class="visually-hidden-focusable" href="#wh_topic_body">Jump to main content</a>
+    <header class="navbar navbar-dark navbar-expand-md wh_header">
+      <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md flex-wrap">
+          <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title"><a href="../../index.html" class="navbar-brand wh_logo"><span class="oxy-logo"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#fff"/></svg> Addons</span></a>
+              <div class="wh_publication_title"><a href="../../index.html"><span class="booktitle"><span class="ph mainbooktitle">Oxygen Add-ons</span></span></a></div>
+            </div>
+            <button type="button" class="navbar-toggler wh_toggle_button" aria-label="Toggle navigation" data-toggle-target="wh_top_menu_and_indexterms_link"><span class="navbar-toggler-icon"></span></button></div>
+          <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+            <nav class="wh_top_menu" role="navigation">
+              <ul class="navbar-nav nav-list"><li><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li><li><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span></li><li><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li><li><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li><li><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li><li><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li><li><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li><li><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li><li><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li></ul>
+            </nav>
+            <div class="wh_indexterms_link"><a href="#" title="Index"><span>Index</span></a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="wh_search_input navbar-form">
+      <form id="searchForm" class="navbar-form" onsubmit="return false">
+        <div role="search" class="d-flex"><input type="search" class="wh_search_textfield form-control" placeholder="Search" aria-label="Search" disabled title="Search is not implemented yet"><button class="wh_search_button" type="button" disabled aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2"><circle cx="6.5" cy="6.5" r="5"/><path d="M10.5 10.5 15 15"/></svg></button></div>
+      </form>
+    </div>
+    <div class="container-fluid" id="wh_topic_body">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-12" id="wh_publication_toc">
+          <nav class="wh_publication_toc" role="navigation" aria-label="Table of Contents">
+            <ul>
+              <li class=""><span class="topicref"><span class="title"><a href="../overview.html">Add-ons</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li>
+              <li class="active"><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span>
+                <ul>
+                  <li class="active"><span class="topicref"><span class="title"><a href="../git-client-add-on.html">Git Client Add-on</a></span></span>
+                    <ul>
+                      <li class=""><span class="topicref"><span class="title"><a href="install-and-configure-access.html">Install and Configure Access</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="set-up-a-repository.html">Set Up a Repository</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="review-stage-commit-and-synchronize-changes.html">Review, Stage, Commit, and Synchronize Changes</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="manage-branches-tags-and-history.html">Manage Branches, Tags, and History</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="use-advanced-git-workflows.html">Use Advanced Git Workflows</a></span></span></li>
+                      <li class="active"><span class="topicref"><span class="title"><a href="git-client-interface-overview.html">Git Client Interface Overview</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="configure-the-git-client.html">Configure the Git Client</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-actions-reference.html">Git Client Actions Reference</a></span></span></li>
+                    </ul>
+                  </li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Content Fusion Connector Add-on</span></span></span></li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Oxygen Feedback Connector Add-on</span></span></span></li>
+                </ul>
+              </li>
+              <li class=""><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-lg-7 col-md-8 col-sm-12">
+          <div class="wh_content_area">
+            <div class="wh_tools d-flex justify-content-between">
+              <nav class="wh_breadcrumb" aria-label="Breadcrumb">
+                <ol class="d-print-none"><li><span class="home"><a href="../../index.html">Home</a></span></li><li><a href="../collaboration-addons.html">Collaboration</a></li><li><a href="../git-client-add-on.html">Git Client Add-on</a></li><li class="active">Git Client Interface Overview</li></ol>
+              </nav>
+              <div class="wh_right_tools">
+                <div class="wh_navigation_links"><span class="navprev"><a href="use-advanced-git-workflows.html" title="Previous topic" class="oxy-icon oxy-icon-arrow-left"></a></span><span class="navnext"><a href="configure-the-git-client.html" title="Next topic" class="oxy-icon oxy-icon-arrow-right"></a></span></div>
+              </div>
+            </div>
+            <div class="wh_topic_content body">
+              <main role="main">
+                <article class="- topic/topic topic nested0" role="article">
+                  <h1 class="title topictitle1">Git Client Interface Overview</h1>
+                  <div class="body">
+                    <p class="p">The Git Client adds three dedicated Git views, a top-level <span class="uicontrol">Git</span> menu, a <span class="uicontrol">Preferences</span> page, and Git actions in context menus in Oxygen. This section describes where to find Git Client actions and how to use them.</p>
+                    <p class="p"><span class="uicontrol">Table 5. Git Client workflow areas by location</span></p>
+                    <div class="table-container">
+                      <table class="table frame-all">
+                        <thead>
+                          <tr>
+                            <th><span class="uicontrol">Location</span></th>
+                            <th><span class="uicontrol">Workflow areas</span></th>
+                            <th><span class="uicontrol">How to access</span></th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><span class="uicontrol">Git Staging</span> view</td>
+                            <td>Review, stage, commit, push, and pull.</td>
+                            <td>Go to <span class="uicontrol">Window &gt; Show View &gt;</span> <span class="uicontrol">Git Staging.</span></td>
+                          </tr>
+                          <tr>
+                            <td><span class="uicontrol">Git Branch Manager</span> view</td>
+                            <td>Work with local and remote branches.</td>
+                            <td>Go to <span class="uicontrol">Window &gt; Show View &gt;</span> <span class="uicontrol">Git Branch Manager.</span></td>
+                          </tr>
+                          <tr>
+                            <td><span class="uicontrol">Git History</span> view</td>
+                            <td>Inspect commits and affected resources.</td>
+                            <td>Go to <span class="uicontrol">Window &gt; Show View &gt;</span> <span class="uicontrol">Git History.</span></td>
+                          </tr>
+                          <tr>
+                            <td><span class="uicontrol">Git</span> menu</td>
+                            <td>Multiple.</td>
+                            <td>Go to <span class="uicontrol">Git.</span></td>
+                          </tr>
+                          <tr>
+                            <td><span class="uicontrol">Project</span>, <span class="uicontrol">DITA Maps Manager</span>, and <span class="uicontrol">Editor</span> views.</td>
+                            <td>Multiple.</td>
+                            <td>Right-click a file or the current file in the <span class="uicontrol">Editor</span> view, and select <img class="image inline-icon" src="../../img/doc/p31-t1.png" alt=""> <span class="uicontrol">Git</span>.</td>
+                          </tr>
+                          <tr>
+                            <td><span class="uicontrol">Preferences</span></td>
+                            <td>Configure preferred Git Client behavior</td>
+                            <td>On the Oxygen toolbar, go to <span class="uicontrol">Op</span><span class="uicontrol">tions &gt; Preferences...</span>.</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <section id="actions-available-across-views" class="section">
+                      <h2 class="title sectiontitle">Actions Available Across Views</h2>
+                      <p class="p">Some Git Client actions are available in more than one view or menu. The following tables show where each shared action is accessible.</p>
+                    </section>
+                    <section id="synchronization-actions" class="section">
+                      <h3 class="title sectiontitle">Synchronization Actions</h3>
+                      <p class="p"><span class="uicontrol">Table 6. Synchronization actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Staging</span></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git Branch Manager</span></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git History</span></th>
+                              <th><span class="uicontrol">Git menu</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td><span class="uicontrol">Toolbar</span></td>
+                              <td><span class="uicontrol">Ellipsis</span></td>
+                              <td><span class="uicontrol">Local</span> <span class="uicontrol">branch</span></td>
+                              <td><span class="uicontrol">Remote</span> <span class="uicontrol">branch</span></td>
+                              <td></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Push</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (merge)</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (rebase)</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull...</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td></td>
+                              <td></td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Fetch</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="branch-actions" class="section">
+                      <h3 class="title sectiontitle">Branch Actions</h3>
+                      <p class="p"><span class="uicontrol">Table 7. Branch actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Stag</span><span class="uicontrol">ing Ellipsis</span></th>
+                              <th><span class="uicontrol">Git Branch Manager</span></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git History</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td></td>
+                              <td><span class="uicontrol">Local branch</span></td>
+                              <td><span class="uicontrol">Remote branch</span></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Checkout</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Create Branch</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Merge</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Track Remote Branch</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="view-and-navigation-actions" class="section">
+                      <h3 class="title sectiontitle">View and Navigation Actions</h3>
+                      <p class="p"><span class="uicontrol">Table 8. View and navigation actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Staging</span></th>
+                              <th></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git menu</span></th>
+                              <th><span class="uicontrol">Oxygen</span></th>
+                              <th></th>
+                              <th></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td><span class="uicontrol">Toolbar</span></td>
+                              <td><span class="uicontrol">Ellipsis</span></td>
+                              <td><span class="uicontrol">Unstaged</span> <span class="uicontrol">files</span></td>
+                              <td></td>
+                              <td><span class="uicontrol">Project</span> <span class="uicontrol">view</span></td>
+                              <td><span class="uicontrol">DITA</span> <span class="uicontrol">Maps</span> <span class="uicontrol">Manager</span></td>
+                              <td><span class="uicontrol">Editor</span></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show Branches</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 57)</a></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show History</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 59)</a></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="p"><span class="uicontrol">Table 8. View and navigation actions (continued)</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Staging</span></th>
+                              <th></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git menu</span></th>
+                              <th><span class="uicontrol">Oxygen</span></th>
+                              <th></th>
+                              <th></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td><span class="uicontrol">Toolbar</span></td>
+                              <td><span class="uicontrol">Ellipsis</span></td>
+                              <td><span class="uicontrol">Unstaged</span> <span class="uicontrol">files</span></td>
+                              <td></td>
+                              <td><span class="uicontrol">Project</span> <span class="uicontrol">view</span></td>
+                              <td><span class="uicontrol">DITA</span> <span class="uicontrol">Maps</span> <span class="uicontrol">Manager</span></td>
+                              <td><span class="uicontrol">Editor</span></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show Tags</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show Blame</span></a> </td>
+                              <td></td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="file-actions" class="section">
+                      <h3 class="title sectiontitle">File Actions</h3>
+                      <p class="p"><span class="uicontrol">Table 9. File actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Staging</span></th>
+                              <th><span class="uicontrol">Oxygen</span></th>
+                              <th></th>
+                              <th></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td></td>
+                              <td><span class="uicontrol">Project view</span></td>
+                              <td><span class="uicontrol">DITA Maps</span> <span class="uicontrol">Manager</span></td>
+                              <td><span class="uicontrol">Editor</span></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Git Diff</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Commit</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Create Repository Here</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="configuration-actions" class="section">
+                      <h3 class="title sectiontitle">Configuration Actions</h3>
+                      <p class="p"><span class="uicontrol">Table 10. Configuration actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Git Staging</span></th>
+                              <th></th>
+                              <th><span class="uicontrol">Git menu</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td></td>
+                              <td><span class="uicontrol">Toolbar</span></td>
+                              <td><span class="uicontrol">Ellipsis</span></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Manage Remote Repositories</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Edit Repository Config File</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Preferences</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Reset All Credentials</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">Stash Changes</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">List Stashes</span></a> </td>
+                              <td>✓</td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">Submodule</span></a> </td>
+                              <td></td>
+                              <td>✓</td>
+                              <td>✓</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="git-staging-view" class="section">
+                      <h2 class="title sectiontitle">Git Staging View</h2>
+                      <p class="p">The <span class="uicontrol">Git Staging</span> view is the main interface for reviewing changes, staging files, writing commit messages, committing, pushing, and pulling.</p>
+                    </section>
+                    <section id="open-git-staging" class="section">
+                      <h3 class="title sectiontitle">Open Git Staging</h3>
+                      <p class="p">To open the <span class="uicontrol">Git Staging</span> view, on the Oxygen toolbar, go to any of the following:</p>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">Window &gt; Show View &gt; Git Staging</span>.</li>
+                        <li class="li"><span class="uicontrol">Tools &gt; Git Client</span>.</li>
+                        <li class="li">
+                          <p class="p"><span class="uicontrol">Git &gt;</span> <img class="image inline-icon" src="../../img/doc/p34-1.png" alt=""> <span class="uicontrol">Show staging</span>.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 26. Git Staging view</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p34-2.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="git-staging-toolbar" class="section">
+                      <h3 class="title sectiontitle">Git Staging Toolbar</h3>
+                      <p class="p">The toolbar contains the main repository-level actions. On the <span class="uicontrol">Git Staging</span> toolbar, <img class="image inline-icon" src="../../img/doc/p35-1.png" alt=""> <span class="uicontrol">Push</span>, <img class="image inline-icon" src="../../img/doc/p35-2.png" alt=""> <span class="uicontrol">Pull</span>, or <img class="image inline-icon" src="../../img/doc/p35-3.png" alt=""><span class="uicontrol">Stash</span> changes to perform repository control. Select <img class="image inline-icon" src="../../img/doc/p35-4.png" alt=""> <span class="uicontrol">Show current repository history</span> or <img class="image inline-icon" src="../../img/doc/p35-5.png" alt=""> <span class="uicontrol">Show Git Branch Manager view</span> to view the repository history and manage branches.</p>
+                      <p class="p">The <img class="image inline-icon" src="../../img/doc/p35-6.png" alt=""><span class="uicontrol">Ellipsis</span> menu provides access to repository setup, synchronization, configuration, and credentialing actions. For a full list, see <a href="git-client-interface-overview.html#actions-available-across-views">Actions Available Across Views</a> and <a href="git-client-interface-overview.html#git-menu">Git Menu</a>.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 27. Git Staging toolbar</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p35-7.png" alt=""></div>
+                    </section>
+                    <section id="git-staging-header" class="section">
+                      <h3 class="title sectiontitle">Git Staging Header</h3>
+                      <p class="p">The header contains working copy and branch actions.</p>
+                      <ul class="ul">
+                        <li class="li">On <span class="uicontrol">Working copy</span>, switch to an existing working copy or add a new one.</li>
+                        <li class="li">
+                          <p class="p">On <span class="uicontrol">Branch</span>, switch to an existing local branch.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 28. Git Staging header</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p35-8.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="git-staging-file-areas" class="section">
+                      <h3 class="title sectiontitle">Git Staging File Areas</h3>
+                      <p class="p">Use the file areas to keep track of which changes are staged.</p>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">Unstaged files</span>: lists modified files that are not staged.</li>
+                        <li class="li">
+                          <p class="p"><span class="uicontrol">Staged files</span>: lists files that are ready to be committed.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 29. Git Staging file areas</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p35-9.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="file-area-actions" class="section">
+                      <h3 class="title sectiontitle">File Area Actions</h3>
+                      <p class="p">Right-click an unstaged or staged file to access the following actions:</p>
+                      <p class="p"><span class="uicontrol">Table 11. Git Staging file area actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Open in Compare Editor</span> (on</a>  <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions">page 53)</a></td>
+                              <td>Opens a comparison for the selected changed file so you can review the exact edits before staging or committing it. Also triggered by double-clicking a file in the <span class="uicontrol">Unstaged files</span> area.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Open</span></a> </td>
+                              <td>Opens the selected file, folder, or submodule in the editor view.</td>
+                            </tr>
+                            <tr>
+                              <td><span class="uicontrol">Show in Explorer</span></td>
+                              <td>Shows the resource in File Explorer.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage</span></a> </td>
+                              <td>Moves the resource to the <span class="uicontrol">Staged files</span> area. Available for unstaged files.</td>
+                            </tr>
+                            <tr>
+                              <td><span class="uicontrol">Unstage</span></td>
+                              <td>Moves the resource to the <span class="uicontrol">Unstaged files</span> area. Available for staged files.</td>
+                            </tr>
+                            <tr>
+                              <td><span class="uicontrol">Resolve conflict</span></td>
+                              <td>Opens a submenu with conflict resolution actions. Available for conflicted files.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Discard</span></a> </td>
+                              <td>Discards a selected file&#x27;s unstaged changes and replaces them with the last committed version. Does not discard staged changes.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="p">Staged files show additional actions:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show History</span></a> - Opens the commit history for the selected file in the <span class="uicontrol">Git History</span> view.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show Blame</span></a> - Opens the file in the editor and colors each line based on the commit that last modified it.</li>
+                      </ul>
+                    </section>
+                    <section id="conflict-resolution-actions" class="section">
+                      <h3 class="title sectiontitle">Conflict Resolution Actions</h3>
+                      <p class="p">The following actions are available during an in-progress operation such as an interrupted merge or rebase. To use them, right-click a conflicted file, select <span class="uicontrol">Resolve conflict</span>, and choose one of the following actions:</p>
+                      <p class="p"><span class="uicontrol">Table 12. Git Staging conflict resolution actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Resolve Using Mine</span></a> </td>
+                              <td>Resolves a conflicted file by keeping the local version and discarding the incoming version.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Resolve Using Theirs</span> (on</a>  <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions">page 56)</a></td>
+                              <td>Resolves a conflicted file by keeping the incoming version and discarding the local version.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Resolve with AI</span></a> </td>
+                              <td>Uses the AI Positron assistant to analyze a conflicted file and propose a resolution. See <a href="review-stage-commit-and-synchronize-changes.html#resolve-file-conflicts-with-ai-positron">Resolve File Conflicts with AI Positron</a>.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      <p>For more information on how to resolve file conflicts, see <a href="review-stage-commit-and-synchronize-changes.html#resolve-file-conflicts">Resolve File Conflicts</a>.</p>
+                      </div>
+                      <p class="p"><span class="uicontrol">Table 12. Git Staging conflict resolution actions (continued)</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Mark as Resolved</span></a> </td>
+                              <td>Marks a conflicted file as resolved after you edit it and choose which changes to keep.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Abort</span></a> </td>
+                              <td>Stops the current in-progress operation and restores the repository to its state before the operation started.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Restart Merge</span></a> </td>
+                              <td>Restarts the current merge so you can resolve conflicts again from the beginning.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Continue Rebase</span></a> </td>
+                              <td>Continues the current rebase after conflicts are resolved.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="stage-actions" class="section">
+                      <h3 class="title sectiontitle">Stage Actions</h3>
+                      <p class="p">The stage actions are located on <span class="uicontrol">Git Staging</span> between the <span class="uicontrol">Unstaged files</span> and <span class="uicontrol">Staged files</span> areas.</p>
+                      <p class="p"><span class="uicontrol">Table 13. Stage controls</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage Selected</span></a> </td>
+                              <td>Moves the selected unstaged files to the <span class="uicontrol">Staged files</span> area.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage All</span></a> </td>
+                              <td>Moves all unstaged files to the <span class="uicontrol">Staged files</span> area. Use only when all current changes belong in the same commit.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Unstage Selected</span></a> </td>
+                              <td>Moves the selected staged files back to the <span class="uicontrol">Unstaged files</span> area without reverting local changes.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Unstage All</span></a> </td>
+                              <td>Moves all staged files back to the <span class="uicontrol">Unstaged files</span> area without removing local changes.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="figcap"><span class="uicontrol">Figure 30. Stage actions</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p37-1.png" alt=""></div>
+                    </section>
+                    <section id="commit-actions" class="section">
+                      <h3 class="title sectiontitle">Commit actions</h3>
+                      <p class="p">On <span class="uicontrol">Commit message</span>, enter a message that describes the staged changes. Then, <span class="uicontrol">Commit</span> them to the current local branch.</p>
+                      <p class="p">For more information, see <a href="review-stage-commit-and-synchronize-changes.html#commit-changes">Commit Changes</a>.</p>
+                    </section>
+                    <section id="commit-message-actions" class="section">
+                      <h3 class="title sectiontitle">Commit message actions</h3>
+                      <p class="p">The commit message toolbar includes actions that modify the commit and commit message.</p>
+                      <p class="p">The following actions modify the commit message:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Generate Commit Message Using AI</span></a> uses the AI Positron assistant to generate a commit message for the staged changes.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Choose a Previously Used Comment</span></a> lets you reuse a previous commit message.</li>
+                      </ul>
+                      <p class="p">The following actions modify commit behavior:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Automatically Push Changes to Remote Branch</span></a> pushes the committed changes to the remote repository immediately after committing.</li>
+                        <li class="li">
+                          <p class="p"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Amend Last Commit</span></a> combines staged changes with the most recent commit or edits the last commit message. Do not amend commits already pushed to a shared remote branch.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 31. Commit message actions</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p38-1.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="git-history-view" class="section">
+                      <h2 class="title sectiontitle">Git History View</h2>
+                      <p class="p">The <span class="uicontrol">Git History</span> view shows the commit history, revision graph, commit details, and affected resources for the selected repository, branch, or resource.</p>
+                    </section>
+                    <section id="open-git-history" class="section">
+                      <h3 class="title sectiontitle">Open Git History</h3>
+                      <p class="p">To open the <span class="uicontrol">Git History</span> view, use one of the following:</p>
+                      <ul class="ul">
+                        <li class="li">In the <span class="uicontrol">Git Staging</span> toolbar, select <img class="image inline-icon" src="../../img/doc/p38-2.png" alt=""><span class="uicontrol">Show current repository history</span>.</li>
+                        <li class="li">Go to <span class="uicontrol">Window &gt; Show View &gt; Git History</span>.</li>
+                        <li class="li">
+                          <p class="p">Select <span class="uicontrol">Show history</span> from the <span class="uicontrol">Git</span> submenu in the <span class="uicontrol">Project</span> view, <span class="uicontrol">DITA Maps Manager</span>, or <span class="uicontrol">Editor</span> view.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 32. Git History view</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p38-3.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="toolbar-and-filter" class="section">
+                      <h3 class="title sectiontitle">Toolbar and Filter</h3>
+                      <p class="p">Use the toolbar to control which commits are shown.</p>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">Branch Chooser</span> - Choose <span class="uicontrol">All branches</span>, <span class="uicontrol">All local branches</span>, <span class="uicontrol">Current branch</span>, or <span class="uicontrol">Current local branch</span>.</li>
+                        <li class="li"><img class="image inline-icon" src="../../img/doc/p38-4.png" alt=""><span class="uicontrol">Link with Editor</span> - Synchronizes the history with the selected editor. Enabled by default.</li>
+                        <li class="li"><img class="image inline-icon" src="../../img/doc/p39-1.png" alt=""><span class="uicontrol">Refresh</span> - Reloads the displayed history.</li>
+                        <li class="li"><span class="uicontrol">Text Filter</span> - Filters commits by message, date, author, commit ID, branch name, or tag name.</li>
+                      </ul>
+                    </section>
+                    <section id="history-table" class="section">
+                      <h3 class="title sectiontitle">History Table</h3>
+                      <p class="p">The history table shows commits in rows. The graph column shows how commits are connected. The other columns show the commit message, date, author, and commit ID.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 33. Git History context menu</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p39-2.png" alt=""></div>
+                      <p class="p">Right-click a commit row to access the following actions:</p>
+                      <p class="p"><span class="uicontrol">Table 14. Git History commit context menu actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Create Tag</span></a> </td>
+                              <td>Creates a tag on the selected commit. A new tag is local until you push it to the remote repository. See <a href="manage-branches-tags-and-history.html#create-tags">Create Tags</a>.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Cherry-Pick</span></a> </td>
+                              <td>Applies the changes from the selected commit to the current branch by creating a new commit with that change.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Revert Commit</span></a> </td>
+                              <td>Creates a commit that reverses all changes from the selected commit. Safe for commits already shared because it adds a new commit instead of rewriting history.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Reset Branch to Commit</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 59)</a></td>
+                              <td>Moves the <code class="codeph">HEAD</code> of the current branch to the selected commit. Use with care on branches shared with other users.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Rebase...</span></a> </td>
+                              <td>Rebases the current branch&#x27;s local commits onto the selected commit. Use only for commits not yet pushed to a shared remote branch.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Explain Commit</span></a> </td>
+                              <td>Uses the AI Positron assistant to explain the changes in the selected commit. See <a href="review-stage-commit-and-synchronize-changes.html#explain-commits-with-ai-positron">Explain Commits with AI Positron</a>.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="p">The table can also show an <span class="uicontrol">Uncommitted changes</span> row. Select it to inspect working-copy changes that are not yet committed.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 34. Git History uncommitted changes row</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p40-1.png" alt=""></div>
+                      <p class="p">Select more than one commit to compare changes across a range of revisions. The lower panes show the boundary commits and the files changed in the selected range.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 35. Git History range comparison</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p40-2.png" alt=""></div>
+                      <p class="p">When you select two or more committed revisions, the lower panes compare the newest and oldest selected commits. The left pane identifies the compared revisions and the right pane lists all files changed between them.</p>
+                      <p class="p">Context menu actions in the changed-files list depend on the change type:</p>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">Modified</span> and <span class="uicontrol">Renamed</span> files: compare the newer version with the older version, or open the newer, older, or working-copy version.</li>
+                        <li class="li"><span class="uicontrol">Added</span> files: open the newer version or, when the file still exists locally, the working-copy version.</li>
+                        <li class="li"><span class="uicontrol">Deleted</span> files: open the older version.</li>
+                      </ul>
+                      <p class="p">If you select the <span class="uicontrol">Uncommitted changes</span> row together with one or more committed revisions, the lower panes compare the current working tree with the oldest selected revision.</p>
+                      <p class="p">When a range comparison produces no differences, the changed-files pane shows <span class="uicontrol">No changes.</span> When the <span class="uicontrol">Uncommitted changes</span> row is selected by itself and there are no unstaged changes, the pane shows <span class="uicontrol">No</span> <span class="uicontrol">unstaged changes.</span></p>
+                      <p class="p">When a merge, rebase, cherry-pick, or revert is in progress, the history view adds amber labels to the commits involved. For more information, see <a href="review-stage-commit-and-synchronize-changes.html#track-in-progress-operations">Track In-Progress Operations</a>.</p>
+                    </section>
+                    <section id="commit-details-pane" class="section">
+                      <h3 class="title sectiontitle">Commit Details Pane</h3>
+                      <p class="p">The commit details pane shows the full commit ID, parent commit, author, date, committer, and commit message for the selected commit.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 36. Git History commit details</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p41-1.png" alt=""></div>
+                    </section>
+                    <section id="affected-resources-pane" class="section">
+                      <h3 class="title sectiontitle">Affected Resources Pane</h3>
+                      <p class="p">The affected resources pane lists the files changed by the selected commit. Right-click a resource to access the following actions:</p>
+                      <p class="p"><span class="uicontrol">Table 15. Git History affected resources pane actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Open Previous Version</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 59)</a></td>
+                              <td>Opens the version of the selected resource from before its deletion. Available for deleted resources.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Open Working Copy Version</span></a> </td>
+                              <td>Opens the current working copy version of the selected resource. Available for added and modified resources.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Reset File to This Commit</span></a> </td>
+                              <td>Checks out the selected version of the resource and overwrites the current working copy version. Available for added and modified resources.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Compare with Previous Ver</span><span class="uicontrol">sion</span></a> </td>
+                              <td>Compares the selected version with the previous version. Available for modified resources.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Compare with Working Copy</span></a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Version</span></a> </td>
+                              <td>Compares the selected version with the current working copy version. Available for modified resources.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Compare with Each Other</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 60)</a></td>
+                              <td>Compares two selected versions of a single file. Available when two versions of the same file are selected.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                    <section id="git-branch-manager-view" class="section">
+                      <h2 class="title sectiontitle">Git Branch Manager View</h2>
+                      <p class="p">The <span class="uicontrol">Git Branch Manager</span> view shows the local and remote branches for the current repository.</p>
+                    </section>
+                    <section id="open-git-branch-manager" class="section">
+                      <h3 class="title sectiontitle">Open Git Branch Manager</h3>
+                      <p class="p">To open the <span class="uicontrol">Git Branch Manager</span> view, use one of the following:</p>
+                      <ul class="ul">
+                        <li class="li">Select<img class="image inline-icon" src="../../img/doc/p42-1.png" alt=""><span class="uicontrol">Show Git Branch Manager view</span> from the <span class="uicontrol">Git Staging</span> toolbar.</li>
+                        <li class="li">Go to <span class="uicontrol">Window &gt; Show View &gt; Git Branch Manager</span>.</li>
+                        <li class="li">
+                          <p class="p">Select <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show Branches</span></a> from the <a href="git-client-interface-overview.html#git-menu"><span class="uicontrol">Git</span> menu</a>.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 37. Git Branch Manager view</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p42-2.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="text-filter-and-refresh" class="section">
+                      <h3 class="title sectiontitle">Text Filter and Refresh</h3>
+                      <p class="p">Use <span class="uicontrol">Text filter</span> to filter the branch tree by name. Select <img class="image inline-icon" src="../../img/doc/p42-3.png" alt=""><span class="uicontrol">Refresh</span> to reload branch information. Opening the view or selecting <span class="uicontrol">Refresh</span> also fetches updates in the background so remote branches and tracking information stay current.</p>
+                    </section>
+                    <section id="branch-tree" class="section">
+                      <h3 class="title sectiontitle">Branch Tree</h3>
+                      <p class="p">The branch tree groups branches into <span class="uicontrol">Local</span> and <span class="uicontrol">Remote</span> nodes. Hover over a branch name to see a tooltip with information about the last commit, including author and date.</p>
+                      <p class="p">For remote branches, use <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Checkout</span></a> to create a local branch from the selected remote branch.</p>
+                      <p class="p">Right-click <span class="uicontrol">Remote</span> to fetch all configured remotes, or right-click an individual remote such as <span class="uicontrol">origin</span> to fetch only that remote.</p>
+                    </section>
+                    <section id="local-branch-actions" class="section">
+                      <h3 class="title sectiontitle">Local Branch Actions</h3>
+                      <p class="p">Right-click a local or remote branch to access shared actions. Shared actions available in the branch context menu — including <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Checkout</span></a>, <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Create Branch</span></a>, <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Merge</span></a>, <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Track</span></a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Remote Branch</span></a>, <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Push</span></a>, and <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull</span></a> — are described in <a href="git-client-interface-overview.html#actions-available-across-views">Actions</a>  <a href="git-client-interface-overview.html#actions-available-across-views">Available Across Views</a>.</p>
+                      <p class="p">Right-click a local branch to access the following actions:</p>
+                      <p class="p"><span class="uicontrol">Table 16. Git Branch Manager local branch context menu actions</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Action</span></th>
+                              <th><span class="uicontrol">Description</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Squash Merge</span></a> </td>
+                              <td>Merges changes from the selected branch since it diverged from the current branch and records the result as a single new commit.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show in History</span></a> </td>
+                              <td>Selects the <code class="codeph">HEAD</code> commit of the selected branch in the <span class="uicontrol">Git History</span> view.</td>
+                            </tr>
+                            <tr>
+                              <td><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Delete Branch</span></a> </td>
+                              <td>Deletes the selected local branch. Make sure the branch work was merged, pushed, or is no longer needed before deleting.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="figcap"><span class="uicontrol">Figure 38. Git Branch Manager local branch context menu</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p43-1.png" alt=""></div>
+                    </section>
+                    <section id="git-menu" class="section">
+                      <h2 class="title sectiontitle">Git Menu</h2>
+                      <p class="p">After you install the Git Client add-on, a top-level <span class="uicontrol">Git</span> menu is available in the main menu bar. Use this menu as a repository-level entry point for common Git actions.</p>
+                      <p class="p">Most actions from the <span class="uicontrol">Git</span> menu apply to the current working copy selected in the <a href="git-client-interface-overview.html#git-staging-view"><span class="uicontrol">Git Staging</span> view</a>. If an action needs a Git repository and no working copy is selected, the Git Client prompts you to select or create one when possible.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 39. Git Menu</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p44-1.png" alt=""></div>
+                    </section>
+                    <section id="repository-setup-and-location-actions" class="section">
+                      <h3 class="title sectiontitle">Repository Setup and Location Actions</h3>
+                      <p class="p">Use these actions to clone a repository, open an existing repository, create a repository in the project, or open the working copy folder outside Oxygen.</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Clone repository...</span></a> - Creates a local copy of a remote repository.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Open repository...</span></a> - Selects an existing local repository.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Create repository in project</span></a> - Initializes a repository in the project folder.</li>
+                        <li class="li">
+                          <p class="p"><span class="uicontrol">Show working copy in</span> - Opens a submenu for opening the working copy folder outside the editor:</p>
+                          <ul class="ul">
+                            <li class="li"><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Finder</span></a> - Opens the working copy folder in Finder.</li>
+                            <li class="li"><a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Terminal</span></a> - Opens the working copy folder in Terminal.</li>
+                          </ul>
+                          <p class="figcap"><span class="uicontrol">Figure 40. Git Menu Show Working Copy In Submenu</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p44-2.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="synchronization-actions-1" class="section">
+                      <h3 class="title sectiontitle">Synchronization Actions</h3>
+                      <p class="p">Use these actions to publish local commits or bring remote changes into the local repository.</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Push</span></a> - Publishes local commits.</li>
+                        <li class="li"><img class="image inline-icon" src="../../img/doc/p45-1.png" alt=""><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull</span></a> - Opens a submenu for bringing remote commits into the local repository:
+                          <ul class="ul">
+                            <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (merge)</span></a> - Pulls and creates a merge commit if needed.</li>
+                            <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (rebase)</span></a> - Pulls and reapplies local commits.</li>
+                            <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull...</span></a> - Pulls from another remote branch.</li>
+                          </ul>
+                        </li>
+                        <li class="li">
+                          <p class="p"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Fetch</span></a> - Retrieves updates from all configured remotes without merging them into the current branch.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 41. Git Menu Pull Submenu</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p45-2.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="views-and-repository-information" class="section">
+                      <h3 class="title sectiontitle">Views and Repository Information</h3>
+                      <p class="p">Use these actions to open Git Client views, inspect branches and tags, view history, or open submodules.</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show staging</span></a> - Opens the main staging view.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show branches</span></a> - Opens branch management.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show tags...</span></a> - Opens tag management.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show history</span></a> - Opens repository history.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">Submodule</span></a> - Opens a repository submodule.</li>
+                      </ul>
+                    </section>
+                    <section id="stash-actions" class="section">
+                      <h3 class="title sectiontitle">Stash Actions</h3>
+                      <p class="p">Use these actions to save local changes temporarily or open the list of existing stashes.</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">Stash changes...</span></a> - Saves working-copy changes for later.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">List stashes...</span></a> - Lists saved stashes.</li>
+                      </ul>
+                    </section>
+                    <section id="remote-repository-and-settings-actions" class="section">
+                      <h3 class="title sectiontitle">Remote Repository and Settings Actions</h3>
+                      <p class="p">Use these actions to manage remotes, track a remote branch, edit repository configuration, or open Git Client settings.</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Manage remote repositories...</span></a> - Adds, edits, or deletes remotes.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Track remote branch...</span></a> - Sets the branch used for fetch, pull, and push.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Edit repository &quot;config&quot; file</span></a> - Opens the repository configuration file.</li>
+                        <li class="li">
+                          <p class="p"><span class="uicontrol">Settings</span> - Opens a submenu with settings-related actions:</p>
+                          <ul class="ul">
+                            <li class="li"><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Preferences</span></a> - Opens the Git Client preferences page.</li>
+                            <li class="li"><a href="git-client-actions-reference.html#configuration-and-preferences-actions"><span class="uicontrol">Reset all credentials</span></a> - Removes stored credentials.</li>
+                          </ul>
+                          <p class="figcap"><span class="uicontrol">Figure 42. Git Menu Settings Submenu</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p46-1.png" alt=""></div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="git-actions-in-other-views-and-editors" class="section">
+                      <h2 class="title sectiontitle">Git Actions in Other Views and Editors</h2>
+                      <p class="p">In addition to the dedicated Git views and the top-level <span class="uicontrol">Git</span> menu, the Git Client add-on contributes Git actions to context menus in other parts of Oxygen. The actions apply to the resource you right-click.</p>
+                      <p class="p">If the resource is not part of a Git repository, Git actions are not available. In the <span class="uicontrol">Project</span> view, right-clicking a folder that is not part of a Git repository shows only <a href="git-client-actions-reference.html#repository-and-working-copy-actions"><span class="uicontrol">Create repository here</span></a>.</p>
+                    </section>
+                    <section id="where-context-menu-git-actions-are-available" class="section">
+                      <h3 class="title sectiontitle">Where Context Menu Git Actions Are Available</h3>
+                      <p class="p">The <span class="uicontrol">Git</span> submenu is available for resources that belong to a Git repository. Its lists different actions depending on where you open it. The provided actions are listed in <a href="git-client-interface-overview.html#actions-available-across-views">Actions Available Across Views</a> and described in their corresponding reference topics.</p>
+                      <p class="p">You can open the Git submenu from the following locations:</p>
+                      <ul>
+                        <li><span class="uicontrol">Project view</span>: Right-click a file or folder and select the <span class="uicontrol">Git</span> submenu.</li>
+                        <li><span class="uicontrol">DITA Maps Manager view</span>: Right-click a topic reference or map reference and select the <span class="uicontrol">Git</span> submenu.</li>
+                        <li><span class="uicontrol">Editor view</span>: Right-click the currently edited file in <span class="uicontrol">Text</span> or <span class="uicontrol">Author</span> mode and select the <span class="uicontrol">Git</span> submenu.</li>
+                      </ul>
+                    </section>
+                  </div>
+                </article>
+              </main>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 d-none d-lg-block">
+          <nav id="wh_topic_toc" role="navigation" class="wh_topic_toc">
+            <div class="wh_topic_label">On this page</div>
+            <ul>
+              <li><a href="#actions-available-across-views">Actions Available Across Views</a></li>
+              <li><a href="#git-staging-view">Git Staging View</a></li>
+              <li><a href="#git-history-view">Git History View</a></li>
+              <li><a href="#git-branch-manager-view">Git Branch Manager View</a></li>
+              <li><a href="#git-menu">Git Menu</a></li>
+              <li><a href="#git-actions-in-other-views-and-editors">Git Actions in Other Views and Editors</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <footer class="navbar-fixed-bottom wh_footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-8 text-start" id="copy">
+            <p>© 2002-2026 SyncRO Soft SRL. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../../js/site.js"></script>
+  </body>
+</html>

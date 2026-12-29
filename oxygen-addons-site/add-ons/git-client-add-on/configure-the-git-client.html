@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configure the Git Client | Oxygen Add-ons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/oxygen-theme.css">
+    <link rel="stylesheet" href="../../css/oxygen.css">
+    <link rel="stylesheet" href="../../css/notes.css">
+    <link rel="stylesheet" href="../../css/addons.css">
+    <link rel="stylesheet" href="../../css/extra.css">
+  </head>
+  <body class="wh_topic_page frmBody"><a class="visually-hidden-focusable" href="#wh_topic_body">Jump to main content</a>
+    <header class="navbar navbar-dark navbar-expand-md wh_header">
+      <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md flex-wrap">
+          <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title"><a href="../../index.html" class="navbar-brand wh_logo"><span class="oxy-logo"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#fff"/></svg> Addons</span></a>
+              <div class="wh_publication_title"><a href="../../index.html"><span class="booktitle"><span class="ph mainbooktitle">Oxygen Add-ons</span></span></a></div>
+            </div>
+            <button type="button" class="navbar-toggler wh_toggle_button" aria-label="Toggle navigation" data-toggle-target="wh_top_menu_and_indexterms_link"><span class="navbar-toggler-icon"></span></button></div>
+          <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+            <nav class="wh_top_menu" role="navigation">
+              <ul class="navbar-nav nav-list"><li><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li><li><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span></li><li><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li><li><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li><li><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li><li><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li><li><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li><li><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li><li><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li></ul>
+            </nav>
+            <div class="wh_indexterms_link"><a href="#" title="Index"><span>Index</span></a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="wh_search_input navbar-form">
+      <form id="searchForm" class="navbar-form" onsubmit="return false">
+        <div role="search" class="d-flex"><input type="search" class="wh_search_textfield form-control" placeholder="Search" aria-label="Search" disabled title="Search is not implemented yet"><button class="wh_search_button" type="button" disabled aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2"><circle cx="6.5" cy="6.5" r="5"/><path d="M10.5 10.5 15 15"/></svg></button></div>
+      </form>
+    </div>
+    <div class="container-fluid" id="wh_topic_body">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-12" id="wh_publication_toc">
+          <nav class="wh_publication_toc" role="navigation" aria-label="Table of Contents">
+            <ul>
+              <li class=""><span class="topicref"><span class="title"><a href="../overview.html">Add-ons</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li>
+              <li class="active"><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span>
+                <ul>
+                  <li class="active"><span class="topicref"><span class="title"><a href="../git-client-add-on.html">Git Client Add-on</a></span></span>
+                    <ul>
+                      <li class=""><span class="topicref"><span class="title"><a href="install-and-configure-access.html">Install and Configure Access</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="set-up-a-repository.html">Set Up a Repository</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="review-stage-commit-and-synchronize-changes.html">Review, Stage, Commit, and Synchronize Changes</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="manage-branches-tags-and-history.html">Manage Branches, Tags, and History</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="use-advanced-git-workflows.html">Use Advanced Git Workflows</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-interface-overview.html">Git Client Interface Overview</a></span></span></li>
+                      <li class="active"><span class="topicref"><span class="title"><a href="configure-the-git-client.html">Configure the Git Client</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-actions-reference.html">Git Client Actions Reference</a></span></span></li>
+                    </ul>
+                  </li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Content Fusion Connector Add-on</span></span></span></li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Oxygen Feedback Connector Add-on</span></span></span></li>
+                </ul>
+              </li>
+              <li class=""><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-lg-7 col-md-8 col-sm-12">
+          <div class="wh_content_area">
+            <div class="wh_tools d-flex justify-content-between">
+              <nav class="wh_breadcrumb" aria-label="Breadcrumb">
+                <ol class="d-print-none"><li><span class="home"><a href="../../index.html">Home</a></span></li><li><a href="../collaboration-addons.html">Collaboration</a></li><li><a href="../git-client-add-on.html">Git Client Add-on</a></li><li class="active">Configure the Git Client</li></ol>
+              </nav>
+              <div class="wh_right_tools">
+                <div class="wh_navigation_links"><span class="navprev"><a href="git-client-interface-overview.html" title="Previous topic" class="oxy-icon oxy-icon-arrow-left"></a></span><span class="navnext"><a href="git-client-actions-reference.html" title="Next topic" class="oxy-icon oxy-icon-arrow-right"></a></span></div>
+              </div>
+            </div>
+            <div class="wh_topic_content body">
+              <main role="main">
+                <article class="- topic/topic topic nested0" role="article">
+                  <h1 class="title topictitle1">Configure the Git Client</h1>
+                  <div class="body">
+                    <p class="p">Use these settings and reference topics to control how the Git Client behaves during common repository operations. You can configure validation before commits or pushes, set preferences, use Git editor variables, and find more Git Client resources.</p>
+                    <section id="project-validation" class="section">
+                      <h2 class="title sectiontitle">Project Validation</h2>
+                    </section>
+                    <section id="validate-each-file-before-a-commit" class="section">
+                      <h3 class="title sectiontitle">Validate Each File Before a Commit</h3>
+                      <p class="p">To validate each file automatically before a commit, select the <a href="configure-the-git-client.html#preferences"><span class="uicontrol">Validate each file before committing</span> option (on</a>  <a href="configure-the-git-client.html#preferences">page 48)</a> in the Git Client <span class="uicontrol">Preferences</span> page.</p>
+                      <p class="p">If validation problems are detected, the commit operation stops and a dialog box states that you can view the problems in the <span class="uicontrol">Git pre-commit validation</span> tab of the <span class="uicontrol">Results</span> area. If the <span class="uicontrol">Allow commit despite validation</span> <span class="uicontrol">problems</span> option is selected, the dialog box includes a <span class="uicontrol">Commit anyway</span> button.</p>
+                    </section>
+                    <section id="validate-before-a-push-operation" class="section">
+                      <h3 class="title sectiontitle">Validate Before a Push Operation</h3>
+                      <p class="p">To validate files from the <span class="uicontrol">Main Files</span> folder automatically before a push operation, select the <a href="configure-the-git-client.html#preferences"><span class="uicontrol">Validate all files</span></a>  <a href="configure-the-git-client.html#preferences"><span class="uicontrol">from the project&#x27;s &quot;Main Files&quot; folder before pushing</span> option</a> in the Git Client <span class="uicontrol">Preferences</span> page.</p>
+                      <p class="p">For this option to work, <span class="uicontrol">Main Files</span> support must be enabled and the files must be added to the <span class="uicontrol">Main Files</span> folder. A validation scenario must also be configured because the validation is based on it. The current repository must be the same as the project loaded in the <span class="uicontrol">Project</span> view and there must be no uncommitted changes. If uncommitted changes are detected, a dialog box offers to create a stash that is applied after project validation.</p>
+                      <p class="p">If validation problems are detected, the push operation stops and a dialog box states that you can view the problems in the <span class="uicontrol">Git pre-push validation</span> tab of the <span class="uicontrol">Results</span> area. If the <span class="uicontrol">Allow push despite validation problems</span> option is selected, the dialog box includes a <span class="uicontrol">Push anyway</span> button.</p>
+                    </section>
+                    <section id="resources-1" class="section">
+                      <h3 class="title sectiontitle">Resources</h3>
+                      <p class="p">For more information about the validation features that can be enabled for the Git Client, watch our video demonstration:</p>
+                      <p class="p"><a href="https://www.youtube.com/embed/pePngNw2J94" target="_blank" rel="noopener">https://www.youtube.com/embed/pePngNw2J94</a></p>
+                    </section>
+                    <section id="preferences" class="section">
+                      <h2 class="title sectiontitle">Preferences</h2>
+                      <p class="p">The Git Client add-on contributes a preferences page to Oxygen. You can access it in any of the following ways:</p>
+                      <ul class="ul">
+                        <li class="li">Go to <span class="uicontrol">Options &gt; Preferences &gt; Plugins &gt; Git Client</span>.</li>
+                        <li class="li">Go to <span class="uicontrol">Git &gt; Settings &gt; Preferences</span>.</li>
+                        <li class="li">
+                          <p class="p">Open the <img class="image inline-icon" src="../../img/doc/p47-1.png" alt=""><a href="git-client-interface-overview.html#git-staging-toolbar"><span class="uicontrol">Ellipsis</span> menu</a> and select <span class="uicontrol">Preferences</span>.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 43. Git Client Preferences Page</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p48-1.png" alt=""></div>
+                        </li>
+                      </ul>
+                      <p class="p">This preferences page includes the following options:</p>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">When detecting a Git repository inside a newly opened project</span> - Determines what happens to the current working copy when a project that contains a Git repository is opened in the <span class="uicontrol">Project</span> view. You can choose between:
+                          <ul class="ul">
+                            <li class="li"><span class="uicontrol">Always switch to the new working copy</span></li>
+                            <li class="li"><span class="uicontrol">Never switch to the new working copy</span></li>
+                            <li class="li"><span class="uicontrol">Always ask</span> (default value)</li>
+                          </ul>
+                        </li>
+                        <li class="li"><span class="uicontrol">Notify me about new commits in the remote repository</span> - Shows notification messages when new commits are detected in the remote repository. By default, this option is not selected.</li>
+                        <li class="li"><span class="uicontrol">Update all submodules after pulling changes from the remote repository</span> - Updates all submodules when the repository is updated using a <span class="uicontrol">Pull</span> operation. This option is selected by default.</li>
+                        <li class="li"><span class="uicontrol">Detect and open Oxygen projects (.xpr) from opened working copies</span> - If this option is selected and a working copy that contains one or more project files (<code class="codeph">.xpr</code>) is opened, the Git Client can open one of the projects. By default, this option is not selected.
+                          <ul class="ul">
+                            <li class="li">If one <code class="codeph">.xpr</code> file is found, it is opened automatically.</li>
+                            <li class="li">If more than one <code class="codeph">.xpr</code> file is found and none of them are open, a dialog box lets you select the <code class="codeph">.xpr</code> file to open.</li>
+                          </ul>
+                        </li>
+                        <li class="li"><span class="uicontrol">Validate each file before committing</span> - Validates each file to be committed. If validation problems are detected, the commit operation stops and a dialog box states that you can view the problems in the <span class="uicontrol">Git</span> <span class="uicontrol">pre-commit validation</span> tab of the <span class="uicontrol">Results</span> area. If the <span class="uicontrol">Allow commit despite validation problems</span> option is selected, the dialog box includes a <span class="uicontrol">Commit anyway</span> button. This option is selected by default.</li>
+                        <li class="li">
+                          <p class="p"><span class="uicontrol">Validate all files from the project&#x27;s &quot;Main Files&quot; folder before pushing</span> - Validates the files in the <span class="uicontrol">Main</span> <span class="uicontrol">Files</span> folder before a push operation.</p>
+                          <p class="p">The following conditions are required for this option to work:</p>
+                          <ul class="ul">
+                            <li class="li"><span class="uicontrol">Main Files</span> support must be enabled and the files must be added to the <span class="uicontrol">Main Files</span> folder.</li>
+                            <li class="li">A validation scenario must be configured because the validation is based on it.</li>
+                            <li class="li">The current repository must be the same as the project loaded in the <span class="uicontrol">Project</span> view and there must be no uncommitted changes. If uncommitted changes are detected, a dialog box offers to create a stash that is applied after project validation.</li>
+                          </ul>
+                          <p class="p">If validation problems are detected, the push operation stops and a dialog box states that you can view the problems in the <span class="uicontrol">Git pre-push validation</span> tab of the <span class="uicontrol">Results</span> area. If the <span class="uicontrol">Allow push despite validation</span> <span class="uicontrol">problems</span> option is selected, the dialog box includes a <span class="uicontrol">Push anyway</span> button. This option is selected by default.</p>
+                        </li>
+                        <li class="li"><span class="uicontrol">Global Options/Project Options</span> - If you select <span class="uicontrol">Project Options</span>, the settings are stored in the project file (<code class="codeph">.xpr</code>) so they can be shared with other users.</li>
+                      </ul>
+                      <p class="p">The <span class="uicontrol">SSH Connections</span> preferences page is under the Git Client preferences page. It includes the following option:</p>
+                      <p class="figcap"><span class="uicontrol">Figure 44. SSH Connections Preferences Page</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p49-1.png" alt=""></div>
+                      <ul class="ul">
+                        <li class="li"><span class="uicontrol">Use SSH Agent</span> - Uses the selected SSH agent to access the SSH keys already stored in it. On Linux, macOS, and BSD, the only supported agent communication mechanism is the usual communication through a Unix domain socket. On Windows, you can choose between:
+                          <ul class="ul">
+                            <li class="li"><span class="uicontrol">Pageant</span></li>
+                            <li class="li"><span class="uicontrol">Win32-OpenSSH</span> (default value)</li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="customize-ai-positron-support" class="section">
+                      <h3 class="title sectiontitle">Customize AI Positron Support</h3>
+                      <p class="p">Provide additional instructions for responses generated by AI models and limit the context sent to them.</p>
+                      <p class="p">Oxygen Git Client lets you configure the following AI settings:</p>
+                      <ul class="ul">
+                        <li class="li">Instructions for generated commit messages, commit explanations, and conflict resolution explanations</li>
+                        <li class="li">Maximum characters and commits sent to an AI model as style context
+                          <div class="- topic/note note note_important"><span class="note__title">Important:</span>
+                            <div class="note__message">
+                              <p class="p">This feature requires the Oxygen Positron AI Assistant add-on.</p>
+                            </div>
+                          </div>
+                        </li>
+                      </ul>
+                      <p class="p">To configure AI support settings, follow these steps:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">Open the <span class="uicontrol">Preferences</span> menu and go to <span class="uicontrol">Plugins &gt; Git Client &gt; AI</span>.</p>
+                          <ol class="ol">
+                            <li class="li">
+                              <p class="p">To open the <span class="uicontrol">Preferences</span> menu, on the toolbar, go to <span class="uicontrol">Options &gt; Preferences</span> or <span class="uicontrol">Git &gt;</span> <img class="image inline-icon" src="../../img/doc/p50-1.png" alt=""> <span class="uicontrol">Settings</span> <span class="uicontrol">&gt; Preferences</span></p>
+                            </li>
+                            <li class="li">
+                              <p class="p">On the left sidebar, go to <span class="uicontrol">Plugins &gt; Git Client &gt; AI</span>, and the Git Client AI preferences page opens.</p>
+                              <p class="figcap"><span class="uicontrol">Figure 45. Navigating to the Git Client AI preferences page</span></p>
+                              <div class="fignone"><img class="image" src="../../img/doc/p50-2.png" alt=""></div>
+                            </li>
+                          </ol>
+                        </li>
+                        <li class="li">
+                          <p class="p">Customize AI integration in the Git Client</p>
+                          <ol class="ol">
+                            <li class="li">
+                              <p class="p">To configure the responses generated by AI actions, provide instructions for AI-generated responses in a setting&#x27;s <span class="uicontrol">Additional Instructions</span> box.</p>
+                              <p class="p"><a href="configure-the-git-client.html#customize-ai-positron-support">Table 17: Configure AI-generated responses</a> shows what each setting&#x27;s <span class="uicontrol">Additional Instructions</span> change.</p>
+                              <p class="p"><span class="uicontrol">Table 17. Configure AI-generated responses</span></p>
+                              <div class="table-container">
+                                <table class="table frame-all">
+                                  <thead>
+                                    <tr>
+                                      <th><span class="uicontrol">Setting</span></th>
+                                      <th><span class="uicontrol">Changes</span></th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td><span class="uicontrol">Commit Message Generation</span></td>
+                                      <td>Commit messages generated by <img class="image inline-icon" src="../../img/doc/p50-t2.png" alt=""><a href="review-stage-commit-and-synchronize-changes.html#commit-changes"><span class="uicontrol">Generate</span></a>  <a href="review-stage-commit-and-synchronize-changes.html#commit-changes"><span class="uicontrol">commit message using AI</span></a>.</td>
+                                    </tr>
+                                    <tr>
+                                      <td><span class="uicontrol">Explain Commits</span></td>
+                                      <td>Commit explanations generated by <a href="review-stage-commit-and-synchronize-changes.html#explain-commits-with-ai-positron"><span class="uicontrol">Explain</span></a>  <a href="review-stage-commit-and-synchronize-changes.html#explain-commits-with-ai-positron"><span class="uicontrol">commit with AI</span></a>.</td>
+                                    </tr>
+                                    <tr>
+                                      <td><span class="uicontrol">AI Conflict Resolution</span></td>
+                                      <td>Conflict resolution explanations generated by <a href="review-stage-commit-and-synchronize-changes.html#resolve-file-conflicts-with-ai-positron"><span class="uicontrol">Resolve with AI</span></a>.</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                            </li>
+                            <li class="li">
+                              <p class="p">Adjust the amount of context sent to AI models on <span class="uicontrol">Context</span>.</p>
+                              <ul class="ul">
+                                <li class="li"><span class="uicontrol">Maximum characters sent to AI</span>: the maximum number of characters sent to an AI model as prompt context (default is 2,095,152).</li>
+                                <li class="li">
+                                  <p class="p"><span class="uicontrol">Recent commits to include for context</span>: the number of commits sent to an AI model as prompt context (default is 5)</p>
+                                  <p class="figcap"><span class="uicontrol">Figure 46. Git Client AI preferences</span></p>
+                                  <div class="fignone"><img class="image" src="../../img/doc/p51-1.png" alt=""></div>
+                                </li>
+                              </ul>
+                            </li>
+                          </ol>
+                        </li>
+                        <li class="li">
+                          <p class="p">Select <span class="uicontrol">OK</span> or <span class="uicontrol">Apply</span> to save your settings.</p>
+                        </li>
+                      </ol>
+                      <p class="p">You can save these settings in an Oxygen project file so the same AI guidance is shared across a team. When generating a commit message, the AI can also take into account the current branch name, recent commit messages, and any draft text already entered in the <span class="uicontrol">Commit message</span> field.</p>
+                    </section>
+                    <section id="editor-variables" class="section">
+                      <h2 class="title sectiontitle">Editor Variables</h2>
+                      <p class="p">The Git Client add-on contributes the following editor variables:</p>
+                      <ul class="ul">
+                        <li class="li"><code class="codeph">${git(working_copy_name)}</code> - The name of the working copy directory.</li>
+                        <li class="li"><code class="codeph">${git(working_copy_path)}</code> - The absolute file path of the working copy directory.</li>
+                        <li class="li"><code class="codeph">${git(working_copy_url)}</code> - The location of the working copy directory as a URL.</li>
+                        <li class="li"><code class="codeph">${git(short_branch_name)}</code> - The short name of the current branch (e.g. <code class="codeph">dev</code>).</li>
+                        <li class="li"><code class="codeph">${git(full_branch_name)}</code> - The full name of the current branch (e.g. <code class="codeph">refs/heads/dev</code>).</li>
+                      </ul>
+                    </section>
+                    <section id="resources-2" class="section">
+                      <h2 class="title sectiontitle">Resources</h2>
+                      <p class="p">For more information about the Git Client add-on and other add-ons that extend Oxygen, see the following webinars, presentations, and articles:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="https://www.oxygenxml.com/events/2021/webinar_add_ons_you_can_use_for_technical_writing.html" target="_blank" rel="noopener">Webinar: Add-ons You Can Use for Technical Writing</a></li>
+                        <li class="li"><a href="https://www.oxygenxml.com/events/2020/webinar_extending_the_functionality_of_Oxygen_using_add_ons.html" target="_blank" rel="noopener">Webinar: Extending the Functionality of Oxygen Using Add-ons</a></li>
+                        <li class="li"><a href="https://www.oxygenxml.com/events/2020/webinar_documentation_management_inspired_by_software_development.html" target="_blank" rel="noopener">Webinar: Docs as Code: Documentation Management Inspired by Software Development</a></li>
+                        <li class="li"><a href="https://www.oxygenxml.com/events/2020/webinar_using_dita_for_small_technical_documentation_teams.html" target="_blank" rel="noopener">Webinar: Using DITA for Small Technical Documentation Teams</a></li>
+                        <li class="li"><a href="https://blog.oxygenxml.com/git-tech-writers/using_git_for_technical_writing.html" target="_blank" rel="noopener">Blog Post: Using Git For Technical Writing</a></li>
+                      </ul>
+                    </section>
+                  </div>
+                </article>
+              </main>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 d-none d-lg-block">
+          <nav id="wh_topic_toc" role="navigation" class="wh_topic_toc">
+            <div class="wh_topic_label">On this page</div>
+            <ul>
+              <li><a href="#project-validation">Project Validation</a></li>
+              <li><a href="#preferences">Preferences</a></li>
+              <li><a href="#editor-variables">Editor Variables</a></li>
+              <li><a href="#resources-2">Resources</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <footer class="navbar-fixed-bottom wh_footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-8 text-start" id="copy">
+            <p>© 2002-2026 SyncRO Soft SRL. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../../js/site.js"></script>
+  </body>
+</html>

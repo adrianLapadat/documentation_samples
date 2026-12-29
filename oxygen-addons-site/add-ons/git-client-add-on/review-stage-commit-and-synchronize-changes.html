@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review, Stage, Commit, and Synchronize Changes | Oxygen Add-ons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/oxygen-theme.css">
+    <link rel="stylesheet" href="../../css/oxygen.css">
+    <link rel="stylesheet" href="../../css/notes.css">
+    <link rel="stylesheet" href="../../css/addons.css">
+    <link rel="stylesheet" href="../../css/extra.css">
+  </head>
+  <body class="wh_topic_page frmBody"><a class="visually-hidden-focusable" href="#wh_topic_body">Jump to main content</a>
+    <header class="navbar navbar-dark navbar-expand-md wh_header">
+      <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md flex-wrap">
+          <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title"><a href="../../index.html" class="navbar-brand wh_logo"><span class="oxy-logo"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#fff"/></svg> Addons</span></a>
+              <div class="wh_publication_title"><a href="../../index.html"><span class="booktitle"><span class="ph mainbooktitle">Oxygen Add-ons</span></span></a></div>
+            </div>
+            <button type="button" class="navbar-toggler wh_toggle_button" aria-label="Toggle navigation" data-toggle-target="wh_top_menu_and_indexterms_link"><span class="navbar-toggler-icon"></span></button></div>
+          <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+            <nav class="wh_top_menu" role="navigation">
+              <ul class="navbar-nav nav-list"><li><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li><li><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span></li><li><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li><li><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li><li><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li><li><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li><li><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li><li><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li><li><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li></ul>
+            </nav>
+            <div class="wh_indexterms_link"><a href="#" title="Index"><span>Index</span></a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="wh_search_input navbar-form">
+      <form id="searchForm" class="navbar-form" onsubmit="return false">
+        <div role="search" class="d-flex"><input type="search" class="wh_search_textfield form-control" placeholder="Search" aria-label="Search" disabled title="Search is not implemented yet"><button class="wh_search_button" type="button" disabled aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2"><circle cx="6.5" cy="6.5" r="5"/><path d="M10.5 10.5 15 15"/></svg></button></div>
+      </form>
+    </div>
+    <div class="container-fluid" id="wh_topic_body">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-12" id="wh_publication_toc">
+          <nav class="wh_publication_toc" role="navigation" aria-label="Table of Contents">
+            <ul>
+              <li class=""><span class="topicref"><span class="title"><a href="../overview.html">Add-ons</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li>
+              <li class="active"><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span>
+                <ul>
+                  <li class="active"><span class="topicref"><span class="title"><a href="../git-client-add-on.html">Git Client Add-on</a></span></span>
+                    <ul>
+                      <li class=""><span class="topicref"><span class="title"><a href="install-and-configure-access.html">Install and Configure Access</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="set-up-a-repository.html">Set Up a Repository</a></span></span></li>
+                      <li class="active"><span class="topicref"><span class="title"><a href="review-stage-commit-and-synchronize-changes.html">Review, Stage, Commit, and Synchronize Changes</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="manage-branches-tags-and-history.html">Manage Branches, Tags, and History</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="use-advanced-git-workflows.html">Use Advanced Git Workflows</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-interface-overview.html">Git Client Interface Overview</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="configure-the-git-client.html">Configure the Git Client</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-actions-reference.html">Git Client Actions Reference</a></span></span></li>
+                    </ul>
+                  </li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Content Fusion Connector Add-on</span></span></span></li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Oxygen Feedback Connector Add-on</span></span></span></li>
+                </ul>
+              </li>
+              <li class=""><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-lg-7 col-md-8 col-sm-12">
+          <div class="wh_content_area">
+            <div class="wh_tools d-flex justify-content-between">
+              <nav class="wh_breadcrumb" aria-label="Breadcrumb">
+                <ol class="d-print-none"><li><span class="home"><a href="../../index.html">Home</a></span></li><li><a href="../collaboration-addons.html">Collaboration</a></li><li><a href="../git-client-add-on.html">Git Client Add-on</a></li><li class="active">Review, Stage, Commit, and Synchronize Changes</li></ol>
+              </nav>
+              <div class="wh_right_tools">
+                <div class="wh_navigation_links"><span class="navprev"><a href="set-up-a-repository.html" title="Previous topic" class="oxy-icon oxy-icon-arrow-left"></a></span><span class="navnext"><a href="manage-branches-tags-and-history.html" title="Next topic" class="oxy-icon oxy-icon-arrow-right"></a></span></div>
+              </div>
+            </div>
+            <div class="wh_topic_content body">
+              <main role="main">
+                <article class="- topic/topic topic nested0" role="article">
+                  <h1 class="title topictitle1">Review, Stage, Commit, and Synchronize Changes</h1>
+                  <div class="body">
+                    <p class="p">Use this section for the daily Git workflow on the <a href="git-client-interface-overview.html#git-staging-view"><span class="uicontrol">Git Staging</span> view</a>. Review the changed resources in the <span class="uicontrol">Unstaged files</span> area, compare changes, move the files that belong in the next commit to the <span class="uicontrol">Staged files</span> area, commit the staged files, and then use <span class="uicontrol">Push</span> or <span class="uicontrol">Pull</span> as needed. If a pull operation reports conflicts, resolve them before you continue.</p>
+                    <section id="review-modified-resources" class="section">
+                      <h2 class="title sectiontitle">Review Modified Resources</h2>
+                      <p class="p">The <span class="uicontrol">Unstaged files</span> area lists changed resources that are not staged for the next commit. These resources can include modified files, new files, and deleted files. </p>
+                      <ul class="ul">
+                        <li class="li">To inspect a changed resource, double-click it or use <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Open in compare editor</span></a> from the context menu.</li>
+                        <li class="li">To prepare files for a commit, move them to the <a href="review-stage-commit-and-synchronize-changes.html#stage-and-unstage-changes"><span class="uicontrol">Staged files</span> area</a>. You can use <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage all</span></a>  to stage all files, or select specific files and use <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage selected</span></a>.</li>
+                        <li class="li">To switch between list view and tree view, use <span class="uicontrol">Switch to tree/list view</span>.</li>
+                        <li class="li">The context menu includes actions such as <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Open</span></a>, <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Stage</span></a>, <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Discard</span></a>, <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show history</span></a>, <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show blame</span></a>, and <span class="uicontrol">Show in Explorer</span> (<span class="uicontrol">Show in Finder</span> on macOS).</li>
+                      </ul>
+                    </section>
+                    <section id="compare-changes" class="section">
+                      <h2 class="title sectiontitle">Compare Changes</h2>
+                      <p class="p">To compare your current changes with the latest committed version, double-click a file in the <a href="review-stage-commit-and-synchronize-changes.html#review-modified-resources"><span class="uicontrol">Unstaged files</span></a>  <a href="review-stage-commit-and-synchronize-changes.html#review-modified-resources">area</a> or <a href="review-stage-commit-and-synchronize-changes.html#stage-and-unstage-changes"><span class="uicontrol">Staged files</span> area</a>. The <span class="uicontrol">Compare Files</span> window opens and highlights the changes.</p>
+                      <p class="p">Use this comparison before you stage and commit files to verify that the next commit contains only your intended changes.</p>
+                    </section>
+                    <section id="comparing-images" class="section">
+                      <h3 class="title sectiontitle">Comparing Images</h3>
+                      <p class="p">When comparing changes for an image file (PNG, JPG, GIF, BMP, TIFF, and other raster formats), a specialized image comparison dialog box is displayed showing the two versions of the image side-by-side. The left panel shows the newer version while the right panel shows the older version. You can use the navigation arrows at the top of the dialog box to move between the two files.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 2. Compare Images Dialog Box</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p14-1.png" alt=""></div>
+                    </section>
+                    <section id="stage-and-unstage-changes" class="section">
+                      <h2 class="title sectiontitle">Stage and Unstage Changes</h2>
+                      <p class="p">The <span class="uicontrol">Staged files</span> area lists the resources that are ready to be committed. Stage only the files that belong in the next commit.</p>
+                      <ul class="ul">
+                        <li class="li">If you decide not to include a staged resource, move it back to the <a href="review-stage-commit-and-synchronize-changes.html#review-modified-resources"><span class="uicontrol">Unstaged files</span> area</a>.</li>
+                        <li class="li">The <span class="uicontrol">Staged files</span> area includes actions similar to the <span class="uicontrol">Unstaged files</span> area, except for <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show history</span> (on</a>  <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions">page 59)</a> and <a href="git-client-actions-reference.html#branch-tag-history-and-blame-actions"><span class="uicontrol">Show blame</span></a>.</li>
+                      </ul>
+                    </section>
+                    <section id="commit-changes" class="section">
+                      <h2 class="title sectiontitle">Commit Changes</h2>
+                      <p class="p">Commit changes after you stage them to create a record of work done on the staged files.</p>
+                      <p class="p">On <span class="uicontrol">Git Staging</span>, enter a message in the <span class="uicontrol">Commit message</span> area that describes the staged changes. Select <span class="uicontrol">Commit</span> to save the staged changes to your local repository.</p>
+                      <p class="p">The toolbar above the <span class="uicontrol">Commit message</span> area includes options that affect the commit:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Generate Commit Message Using AI</span></a> - Creates a draft commit message based on the staged changes. You can customize how AI generates commit messages on the <a href="configure-the-git-client.html#customize-ai-positron-support">Git Client AI preferences</a> page.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Choose a Previously Used Comment</span></a> - Reuses a previous commit message.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Amend Last Commit</span></a> - Adds the staged changes to the most recent local commit or edits its commit message.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Automatically Push Changes to Remote Branch</span></a> - Pushes the commit to the remote repository immediately after committing.
+                          <div class="- topic/note note note_note"><span class="note__title">Note:</span>
+                            <div class="note__message">
+                              <p class="p">If your environment is configured for commit signing, you can sign commits using SSH or GPG keys. GPG support in JGit honors the <code class="codeph">GNUPGHOME</code> environment variable. If set, that directory is used as the GPG home where keys are stored. If not set, JGit defaults to <code class="codeph">%APPDATA%\gnupg</code> on Windows and <code class="codeph">~/.gnupg</code> on other systems. The <code class="codeph">jgit.gpg.home</code> Java system property takes precedence over <code class="codeph">GNUPGHOME</code> if both are set.</p>
+                            </div>
+                          </div>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="push-and-pull-changes" class="section">
+                      <h2 class="title sectiontitle">Push and Pull Changes</h2>
+                      <p class="p">Use <img class="image inline-icon" src="../../img/doc/p15-1.png" alt=""> <span class="uicontrol">Push</span> to send your commits to the remote repository. Use <img class="image inline-icon" src="../../img/doc/p15-2.png" alt=""> <span class="uicontrol">Pull</span> to download commits from the remote repository and update your local branch.</p>
+                    </section>
+                    <section id="push-changes" class="section">
+                      <h3 class="title sectiontitle">Push Changes</h3>
+                      <p class="p">On <span class="uicontrol">Git Staging</span>, select <img class="image inline-icon" src="../../img/doc/p15-3.png" alt=""><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"> <span class="uicontrol">Push</span></a> to send your local commits to the remote repository.</p>
+                      <p class="p">If the remote branch has commits that you do not have locally, the push fails. Pull first to update your local branch, then push again.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 3. Push Error When Local Branch Is Behind</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p15-4.png" alt=""></div>
+                      <div class="- topic/note note note_note"><span class="note__title">Note:</span>
+                        <div class="note__message">
+                          <p class="p">When you push a local branch that does not have a corresponding remote branch, a remote branch with the same name is created automatically.</p>
+                        </div>
+                      </div>
+                    </section>
+                    <section id="pull-changes" class="section">
+                      <h3 class="title sectiontitle">Pull Changes</h3>
+                      <p class="p">On <span class="uicontrol">Git Staging</span>, select <img class="image inline-icon" src="../../img/doc/p15-5.png" alt=""><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"> <span class="uicontrol">Pull</span></a> to download commits from the remote repository and update your local branch.</p>
+                      <p class="p">The <img class="image inline-icon" src="../../img/doc/p15-6.png" alt=""> <span class="uicontrol">Pull</span> drop-down menu offers two options:</p>
+                      <ul class="ul">
+                        <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (merge)</span></a> - Merges the remote commits into your local branch. Creates a merge commit if both branches have new commits.</li>
+                        <li class="li"><a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull (rebase)</span></a> - Replays your local commits on top of the remote commits. Keeps a linear history without merge commits.</li>
+                      </ul>
+                      <p class="p">The option you choose becomes the default <img class="image inline-icon" src="../../img/doc/p15-6.png" alt=""> <span class="uicontrol">Pull</span> action.</p>
+                      <p class="p">To pull from a different remote branch, use <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Pull...</span></a>. If the pull causes file conflicts, resolve them before continuing. For details, see <a href="review-stage-commit-and-synchronize-changes.html#resolve-file-conflicts">Resolve File Conflicts</a>.</p>
+                    </section>
+                    <section id="resolve-file-conflicts" class="section">
+                      <h2 class="title sectiontitle">Resolve File Conflicts</h2>
+                      <p class="p">File conflicts happen when two branches modify the same part of a file in incompatible ways and Git cannot merge them automatically. Conflicts can occur during operations such as merge, rebase, cherry-pick, or revert.</p>
+                      <p class="p">On <span class="uicontrol">Git Staging</span>, conflicted files appear in <span class="uicontrol">Unstaged files</span>. To resolve a conflict, follow these steps:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">Open a conflicted file in the compare editor to view the differences between its local and incoming versions. To open a file in the compare editor, on <a href="review-stage-commit-and-synchronize-changes.html#review-modified-resources"><span class="uicontrol">Unstaged files</span></a>, double-click it. Alternatively, right-click it and select <span class="uicontrol">Open in Compare Editor</span>.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 4. Conflicted file context menu</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p16-1.png" alt=""></div>
+                        </li>
+                        <li class="li">
+                          <p class="p">Choose how to resolve the conflict:</p>
+                          <ul class="ul">
+                            <li class="li">To keep changes from both versions, use the compare editor to choose which changes to keep. When done, select <span class="uicontrol">Apply</span>.</li>
+                            <li class="li">To accept one version entirely, right-click the conflicted file, select <span class="uicontrol">Resolve conflict</span>, and choose <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Resolve Using Mine</span></a> to keep the local version, or <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Resolve Using Theirs</span></a>  to accept the incoming version.</li>
+                            <li class="li">To mark a file as resolved without editing it, right-click it and select <a href="git-client-actions-reference.html#synchronization-and-conflict-resolution-actions"><span class="uicontrol">Mark as Resolved</span></a>.</li>
+                          </ul>
+                        </li>
+                      </ol>
+                      <p class="p">Resolved files are staged automatically and appear in <span class="uicontrol">Staged files</span>.</p>
+                      <p class="p">During an in-progress operation, <span class="uicontrol">Git Staging</span> identifies the current operation and lists conflicted files in <span class="uicontrol">Unstaged files</span>. The <span class="uicontrol">Git History</span> view shows the relationship between the source and destination commits. For details, see <a href="review-stage-commit-and-synchronize-changes.html#track-in-progress-operations">Track In-Progress Operations</a>.</p>
+                    </section>
+                    <section id="resolve-file-conflicts-with-ai-positron" class="section">
+                      <h3 class="title sectiontitle">Resolve File Conflicts with AI Positron</h3>
+                      <p class="p">Use AI to analyze a conflicted file, review a proposed resolution, and apply the result to the working copy.</p>
+                      <p class="p">When a merge, rebase, cherry-pick, revert, or stash pop produces a conflict, you can use <span class="uicontrol">Resolve with AI</span> to generate a suggested resolution. The AI analyzes the conflicted file and its common ancestor, then opens a review dialog where you can inspect, edit, and apply the proposed result.</p>
+                      <div class="- topic/note note note_important"><span class="note__title">Important:</span>
+                        <div class="note__message">
+                          <p class="p">This feature requires the Oxygen Positron AI Assistant add-on.</p>
+                        </div>
+                      </div>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">On <span class="uicontrol">Git Staging &gt; Unstaged files</span>, right-click a conflicted file to open the context menu.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">In the context menu, go to <span class="uicontrol">Resolve conflict &gt; Resolve with AI</span>.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">Wait for the AI to generate a resolution. Once it is done, the <span class="uicontrol">AI Conflict Resolution</span> window opens.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">View the explanation for the resolution on <span class="uicontrol">AI Analysis</span>.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">On <span class="uicontrol">Review proposed changes</span>, compare the proposed resolution against the other versions of the file:</p>
+                          <ul class="ul">
+                            <li class="li"><span class="uicontrol">Resolved vs Mine</span>: the resolved file next to the local version.</li>
+                            <li class="li"><span class="uicontrol">Resolved vs Theirs</span>: the resolved file next to the incoming version.</li>
+                            <li class="li"><span class="uicontrol">Resolved vs Conflicted</span>: the resolved file next to the conflicted version.</li>
+                            <li class="li"><span class="uicontrol">Mine vs Theirs</span>: the local version next to the incoming version.</li>
+                          </ul>
+                        </li>
+                        <li class="li">
+                          <p class="p">(Optional) Edit the AI suggestion directly in any <span class="uicontrol">Diff Files</span> view.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">(Optional) Select <span class="uicontrol">Restore Original AI Suggestion</span> to discard manual edits to the resolved file.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">Select <span class="uicontrol">Apply AI Suggestion</span> to accept the resolution.</p>
+                        </li>
+                      </ol>
+                      <p class="p">The resolved content is written to the working copy and the file is staged automatically.</p>
+                      <p class="p">To customize AI conflict resolution behavior, go to <a href="configure-the-git-client.html#customize-ai-positron-support">Git Client AI preferences</a>.</p>
+                    </section>
+                    <section id="track-in-progress-operations" class="section">
+                      <h3 class="title sectiontitle">Track In-Progress Operations</h3>
+                      <p class="p">During in-progress operations, the Git Client shows the current operation on <span class="uicontrol">Git Staging</span> and visualizes it in the revision graph on <span class="uicontrol">Git History</span>. In-progress operations include merging, rebasing, cherry-picking, and reverting.</p>
+                      <p class="p">The <span class="uicontrol">Git Staging</span> view identifies the operation type (for example, <span class="uicontrol">Merging...</span>).</p>
+                      <p class="figcap"><span class="uicontrol">Figure 5. Git Staging view during a merge conflict</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p18-1.png" alt=""></div>
+                      <p class="p">The <span class="uicontrol">Git History</span> table displays an amber label next to the current commit and the source commit. Changes from the source commit are applied to the current commit.</p>
+                      <p class="p">The current commit is always labeled <span class="uicontrol">Start (Mine)</span>. Source commit labels vary by operation, as shown in the following table:</p>
+                      <p class="p"><span class="uicontrol">Table 1. Source commit labels</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Operation</span></th>
+                              <th><span class="uicontrol">Label</span></th>
+                              <th><span class="uicontrol">What it identifies</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Merge</td>
+                              <td><span class="uicontrol">Incoming (Theirs)</span></td>
+                              <td>The merge source commit.</td>
+                            </tr>
+                            <tr>
+                              <td>Rebase</td>
+                              <td><span class="uicontrol">HEAD</span></td>
+                              <td>The rebase source commit.</td>
+                            </tr>
+                            <tr>
+                              <td>Cherry-pick</td>
+                              <td><span class="uicontrol">Cherry-picked commit</span></td>
+                              <td>The cherry-picked commit.</td>
+                            </tr>
+                            <tr>
+                              <td>Revert</td>
+                              <td><span class="uicontrol">Reverted commit</span></td>
+                              <td>The commit the branch will revert to.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="p">The Git Client also draws a dashed grey line from the source commit to the current branch&#x27;s <span class="uicontrol">Uncommitted</span> <span class="uicontrol">changes</span> node.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 6. Git History view during a merge conflict</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p19-1.png" alt=""></div>
+                    </section>
+                    <section id="abort-restart-or-continue-in-progress-git-operations" class="section">
+                      <h3 class="title sectiontitle">Abort, Restart, or Continue In-Progress Git Operations</h3>
+                      <p class="p">When a Git operation is in progress, use the conflict panel on <span class="uicontrol">Git Staging</span> to abort, restart, or continue the operation.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 7. Git Staging view during a cherry-pick conflict</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p19-2.png" alt=""></div>
+                    </section>
+                    <section id="abort-in-progress-operation" class="section">
+                      <h4 class="title sectiontitle">Abort In-Progress Operation</h4>
+                      <p class="p">To abort an in-progress operation, select <span class="uicontrol">Abort</span>.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 8. Conflict panel during cherry-pick</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p19-3.png" alt=""></div>
+                    </section>
+                    <section id="continue-rebase" class="section">
+                      <h4 class="title sectiontitle">Continue Rebase</h4>
+                      <p class="p">To continue to the next commit during a rebase operation, select <span class="uicontrol">Continue Rebase</span>.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 9. Conflict panel during rebase</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p20-1.png" alt=""></div>
+                    </section>
+                    <section id="restart-merge" class="section">
+                      <h4 class="title sectiontitle">Restart Merge</h4>
+                      <p class="p">To restart a merge operation, select <span class="uicontrol">Restart</span>.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 10. Conflict panel during merge</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p20-2.png" alt=""></div>
+                      <div class="- topic/note note note_note"><span class="note__title">Note:</span>
+                        <div class="note__message">
+                          <p class="p">You can abort or restart an in-progress operation at any time before you commit.</p>
+                        </div>
+                      </div>
+                    </section>
+                    <section id="exclude-files-from-version-control" class="section">
+                      <h2 class="title sectiontitle">Exclude files from version control</h2>
+                      <p class="p">Exclude untracked files and folders from Git version control by adding them to a project&#x27;s <code class="codeph">.gitignore</code> or the global <code class="codeph">.ignore</code> file.</p>
+                      <p class="p">Each line in an ignore file specifies a pattern, for example a file path or extension. Git uses these patterns to determine which files to exclude from version control.</p>
+                      <p class="p">Git uses <code class="codeph">.gitignore</code> files for repository-level version control and the <code class="codeph">.ignore</code> file for user-level version control. Each repository has its own <code class="codeph">.gitignore</code> file, while each user has their own <code class="codeph">.ignore</code> file.</p>
+                      <p class="p">To exclude a pattern from project-level version control, add it to the <code class="codeph">.gitignore</code> file of the repository associated with that project. To exclude a file from version control across all projects, add it to the <code class="codeph">.ignore</code> file.</p>
+                      <p class="p">Once you add a path or pattern to either ignore file, the associated untracked file or folder no longer appears on <span class="uicontrol">Git Staging</span> &gt; <span class="uicontrol">Unstaged Files</span>. To re-enable change tracking, remove the path or pattern from the relevant ignore file.</p>
+                      <div class="- topic/note note note_note"><span class="note__title">Note:</span>
+                        <div class="note__message">
+                          <p class="p">Ignore actions on <span class="uicontrol">Unstaged files</span> are available for untracked files only.</p>
+                        </div>
+                      </div>
+                    </section>
+                    <section id="add-patterns-to-project-gitignore-automatically" class="section">
+                      <h3 class="title sectiontitle">Add patterns to project .gitignore automatically</h3>
+                      <p class="p">To access the automatic ignore actions, follow these steps:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">On <span class="uicontrol">Git Staging &gt; Unstaged files</span>, select the files and folders you want to exclude from project version control.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">Right-click anywhere in <span class="uicontrol">Unstaged files</span> to open the context menu.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">In the context menu, select <span class="uicontrol">Ignore</span>.</p>
+                          <ol class="ol">
+                            <li class="li">
+                              <p class="p">If you select multiple items, the Git Client adds them to the project <code class="codeph">.gitignore</code>.</p>
+                            </li>
+                            <li class="li">
+                              <p class="p">If you select a file or folder, choose an action from the <span class="uicontrol">Ignore</span> submenu. Your available actions depend on whether you select a file or folder.</p>
+                              <p class="figcap"><span class="uicontrol">Figure 11. Accessing ignore actions from an untracked resource</span></p>
+                              <div class="fignone"><img class="image" src="../../img/doc/p21-1.png" alt=""></div>
+                              <p class="p"><span class="uicontrol">Table 2. Actions that ignore files</span></p>
+                              <div class="table-container">
+                                <table class="table frame-all">
+                                  <thead>
+                                    <tr>
+                                      <th><span class="uicontrol">Action</span></th>
+                                      <th><span class="uicontrol">To access</span></th>
+                                      <th><span class="uicontrol">Excludes</span></th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td><span class="uicontrol">Ignore this file</span></td>
+                                      <td>Select a file</td>
+                                      <td>The selected file.</td>
+                                    </tr>
+                                    <tr>
+                                      <td><span class="uicontrol">Ignore by extension</span></td>
+                                      <td>Select a file</td>
+                                      <td>Files with the same extension as the selected file.</td>
+                                    </tr>
+                                    <tr>
+                                      <td><span class="uicontrol">Ignore all files</span></td>
+                                      <td>Select a folder</td>
+                                      <td>All files in the selected folder.</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                              <p class="p"><span class="uicontrol">Table 3. Actions that ignore folders</span></p>
+                              <div class="table-container">
+                                <table class="table frame-all">
+                                  <thead>
+                                    <tr>
+                                      <th><span class="uicontrol">Action</span></th>
+                                      <th><span class="uicontrol">To access</span></th>
+                                      <th><span class="uicontrol">Excludes</span></th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <td><span class="uicontrol">Ignore this directory</span></td>
+                                      <td>Select a folder</td>
+                                      <td>The selected folder and its contents.</td>
+                                    </tr>
+                                    <tr>
+                                      <td><span class="uicontrol">Ignore parent directory</span></td>
+                                      <td>Select a file</td>
+                                      <td>The selected file&#x27;s parent folder and its contents.</td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </div>
+                            </li>
+                          </ol>
+                        </li>
+                      </ol>
+                      <p class="p">The selected file or folder no longer appears on <span class="uicontrol">Unstaged files</span> and its pattern is added to the project <code class="codeph">.gitignore</code>.</p>
+                    </section>
+                    <section id="open-ignore-files" class="section">
+                      <h3 class="title sectiontitle">Open ignore files</h3>
+                      <p class="p">Use the <code class="codeph">.gitignore</code> file to exclude files from repository or project-level version control, and the global <code class="codeph">.ignore</code> file to exclude files from version control across all repositories on your machine.</p>
+                      <p class="p">To open ignore files, first go to the <span class="uicontrol">Git Staging</span> view.</p>
+                      <ul class="ul">
+                        <li class="li">
+                          <p class="p">To open ignore files at any time, go to the <img class="image inline-icon" src="../../img/doc/p22-1.png" alt=""><a href="git-client-interface-overview.html#git-staging-toolbar"><span class="uicontrol">Ellipsis</span> menu</a> and select <span class="uicontrol">Ignore</span>. From the <span class="uicontrol">Ignore</span> submenu, select <span class="uicontrol">Open project .gitignore</span> or <span class="uicontrol">Open global ignore file</span>.</p>
+                          <p class="figcap"><span class="uicontrol">Figure 12. Accessing ignore files from Git Staging Ellipsis menu</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p22-2.png" alt=""></div>
+                        </li>
+                        <li class="li">To open ignore files from an untracked resource, on <span class="uicontrol">Unstaged files</span>, right-click an untracked file or folder to open the context menu.
+                          <ul class="ul">
+                            <li class="li">To open a project&#x27;s <code class="codeph">.gitignore</code>, select <span class="uicontrol">Ignore &gt; Open project .gitignore</span>.</li>
+                            <li class="li">To open the global <code class="codeph">.ignore</code> file, select <span class="uicontrol">Ignore &gt; Open global ignore file</span>.</li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </section>
+                    <section id="review-commits" class="section">
+                      <h2 class="title sectiontitle">Review Commits</h2>
+                      <p class="p">Reviewing commits helps you understand how the work on a branch changes the project itself. This helps you build a mental model of how the work done on multiple branches affects the project. This mental model is useful when performing merge-like operations between branches and helps prevent file conflicts.</p>
+                      <p class="p">Review commits on <span class="uicontrol">Git History</span> or in an external application of your choice. The following sections describe how to review an individual commit, compare multiple commits, and compare the working copy with a previous revision.</p>
+                      <div class="- topic/note note note_tip"><span class="note__title">Tip:</span>
+                        <div class="note__message">
+                          <p class="p">The <span class="uicontrol">Git History</span> table lists commits in order from latest to oldest.</p>
+                        </div>
+                      </div>
+                    </section>
+                    <section id="review-a-commit" class="section">
+                      <h3 class="title sectiontitle">Review a Commit</h3>
+                      <p class="p">To review a commit, select it in the <span class="uicontrol">Git History</span> table and the review panes update with the following information:</p>
+                      <p class="p"><span class="uicontrol">Table 4. Single commit information</span></p>
+                      <div class="table-container">
+                        <table class="table frame-all">
+                          <thead>
+                            <tr>
+                              <th><span class="uicontrol">Location</span></th>
+                              <th><span class="uicontrol">Pane</span></th>
+                              <th><span class="uicontrol">Shows</span></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><span class="uicontrol">Git History</span> view, Bottom-left</td>
+                              <td><span class="uicontrol">Commit details</span></td>
+                              <td>Commit hash, commit parent hash, author, date, and committer.</td>
+                            </tr>
+                            <tr>
+                              <td><span class="uicontrol">Git History</span> view, Bottom-right</td>
+                              <td><span class="uicontrol">Affected resources</span></td>
+                              <td>Files modified by the commit.</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <p class="figcap"><span class="uicontrol">Figure 13. Reviewing a single commit</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p23-1.png" alt=""></div>
+                    </section>
+                    <section id="compare-multiple-revisions" class="section">
+                      <h3 class="title sectiontitle">Compare Multiple Revisions</h3>
+                      <p class="p">Select multiple commits to see what changed between the latest and oldest selected commit.</p>
+                      <p class="p">To compare multiple revisions, create a revision comparison. To create a revision comparison, follow these steps:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">On <span class="uicontrol">Git History</span>, select two or more commits.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">(Optional) Add or remove commits from the comparison:</p>
+                          <ul class="ul">
+                            <li class="li">Hold <span class="uicontrol">Control</span> and select to add an individual commit or remove a selected commit.</li>
+                            <li class="li">Hold <span class="uicontrol">Shift</span> and select to add multiple commits at once or remove multiple selected commits.</li>
+                            <li class="li">Select any commit to end the revision comparison.</li>
+                          </ul>
+                        </li>
+                        <li class="li">
+                          <p class="p">The review panes update as you add or remove commits:</p>
+                          <ul class="ul">
+                            <li class="li">The bottom-left <span class="uicontrol">Commit details</span> pane shows the start and end point of the comparison.</li>
+                            <li class="li">The bottom-right <span class="uicontrol">Affected resources</span> pane lists the files modified after the oldest commit.</li>
+                          </ul>
+                          <p class="figcap"><span class="uicontrol">Figure 14. Comparing multiple revisions</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p23-2.png" alt=""></div>
+                        </li>
+                      </ol>
+                    </section>
+                    <section id="compare-working-copy-with-prior-revisions" class="section">
+                      <h3 class="title sectiontitle">Compare Working Copy with Prior Revisions</h3>
+                      <p class="p">Compare your working copy with another revision to view the differences between the working copy and that revision.</p>
+                      <div class="- topic/note note note_attention"><span class="note__title">Attention:</span>
+                        <div class="note__message">
+                          <p class="p">To access this feature, your working copy must have uncommitted changes.</p>
+                        </div>
+                      </div>
+                      <p class="p">To compare your working copy with a revision, follow these steps:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">Define the start and end points of the comparison.</p>
+                          <p class="p">To do so, follow these steps in any order:</p>
+                          <ul class="ul">
+                            <li class="li">Select the gray <span class="uicontrol">Uncommitted changes</span> node, which represents the current working copy.</li>
+                            <li class="li">Select a revision to compare against your working copy.</li>
+                          </ul>
+                          <p class="p">Select either point first, then press <span class="uicontrol">Control</span> or <span class="uicontrol">Shift</span> and select the second.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">Wait for the revision comparison to load and the review panes update.</p>
+                          <ul class="ul">
+                            <li class="li">The bottom-left <span class="uicontrol">Comparing working copy with revision</span> pane shows the revision being compared with the working copy.</li>
+                            <li class="li">The bottom-right <span class="uicontrol">Affected resources</span> pane shows all files that differ between the revisions.</li>
+                          </ul>
+                          <p class="figcap"><span class="uicontrol">Figure 15. Comparing a revision with the working copy</span></p>
+                          <div class="fignone"><img class="image" src="../../img/doc/p24-1.png" alt=""></div>
+                        </li>
+                      </ol>
+                    </section>
+                    <section id="explain-commits-with-ai-positron" class="section">
+                      <h2 class="title sectiontitle">Explain Commits with AI Positron</h2>
+                      <p class="p">Use <img class="image inline-icon" src="../../img/doc/p24-2.png" alt=""><span class="uicontrol">Explain commit with AI</span> to generate a summary of all changes in a commit. This is useful when the commit message does not provide enough detail or you want a quick overview of what changed.</p>
+                      <div class="- topic/note note note_important"><span class="note__title">Important:</span>
+                        <div class="note__message">
+                          <p class="p">This feature requires the Oxygen Positron AI Assistant add-on.</p>
+                        </div>
+                      </div>
+                      <p class="p">To explain commits with AI, follow these instructions:</p>
+                      <ol class="ol">
+                        <li class="li">
+                          <p class="p">To explain a single commit, on <span class="uicontrol">Git History</span>, right-click a commit and select <img class="image inline-icon" src="../../img/doc/p24-3.png" alt=""><span class="uicontrol">Explain commit with AI</span>.</p>
+                        </li>
+                        <li class="li">
+                          <p class="p">To explain multiple commits, select one or more commits. Right-click a selected commit and select <img class="image inline-icon" src="../../img/doc/p24-4.png" alt=""><span class="uicontrol">Explain commits with AI</span></p>
+                        </li>
+                      </ol>
+                      <p class="p">The <span class="uicontrol">AI Positron</span> view opens and the AI Positron assistant explains the commit.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 16. Explain Commit with AI on Git History</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p25-1.png" alt=""></div>
+                      <p class="p">You can customize how commit explanations are generated on the <a href="configure-the-git-client.html#customize-ai-positron-support">Git Client AI preferences</a> page. For example, you can add project-specific instructions and save them in an Oxygen project file so the same guidance is shared across a team.</p>
+                    </section>
+                  </div>
+                </article>
+              </main>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 d-none d-lg-block">
+          <nav id="wh_topic_toc" role="navigation" class="wh_topic_toc">
+            <div class="wh_topic_label">On this page</div>
+            <ul>
+              <li><a href="#review-modified-resources">Review Modified Resources</a></li>
+              <li><a href="#compare-changes">Compare Changes</a></li>
+              <li><a href="#stage-and-unstage-changes">Stage and Unstage Changes</a></li>
+              <li><a href="#commit-changes">Commit Changes</a></li>
+              <li><a href="#push-and-pull-changes">Push and Pull Changes</a></li>
+              <li><a href="#resolve-file-conflicts">Resolve File Conflicts</a></li>
+              <li><a href="#exclude-files-from-version-control">Exclude files from version control</a></li>
+              <li><a href="#review-commits">Review Commits</a></li>
+              <li><a href="#explain-commits-with-ai-positron">Explain Commits with AI Positron</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <footer class="navbar-fixed-bottom wh_footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-8 text-start" id="copy">
+            <p>© 2002-2026 SyncRO Soft SRL. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../../js/site.js"></script>
+  </body>
+</html>

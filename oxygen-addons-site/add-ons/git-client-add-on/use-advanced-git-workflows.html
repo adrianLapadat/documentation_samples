@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use Advanced Git Workflows | Oxygen Add-ons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/bootstrap.css">
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="stylesheet" href="../../css/oxygen-theme.css">
+    <link rel="stylesheet" href="../../css/oxygen.css">
+    <link rel="stylesheet" href="../../css/notes.css">
+    <link rel="stylesheet" href="../../css/addons.css">
+    <link rel="stylesheet" href="../../css/extra.css">
+  </head>
+  <body class="wh_topic_page frmBody"><a class="visually-hidden-focusable" href="#wh_topic_body">Jump to main content</a>
+    <header class="navbar navbar-dark navbar-expand-md wh_header">
+      <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md flex-wrap">
+          <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title"><a href="../../index.html" class="navbar-brand wh_logo"><span class="oxy-logo"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="#fff"/></svg> Addons</span></a>
+              <div class="wh_publication_title"><a href="../../index.html"><span class="booktitle"><span class="ph mainbooktitle">Oxygen Add-ons</span></span></a></div>
+            </div>
+            <button type="button" class="navbar-toggler wh_toggle_button" aria-label="Toggle navigation" data-toggle-target="wh_top_menu_and_indexterms_link"><span class="navbar-toggler-icon"></span></button></div>
+          <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+            <nav class="wh_top_menu" role="navigation">
+              <ul class="navbar-nav nav-list"><li><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li><li><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span></li><li><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li><li><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li><li><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li><li><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li><li><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li><li><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li><li><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li></ul>
+            </nav>
+            <div class="wh_indexterms_link"><a href="#" title="Index"><span>Index</span></a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="wh_search_input navbar-form">
+      <form id="searchForm" class="navbar-form" onsubmit="return false">
+        <div role="search" class="d-flex"><input type="search" class="wh_search_textfield form-control" placeholder="Search" aria-label="Search" disabled title="Search is not implemented yet"><button class="wh_search_button" type="button" disabled aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2"><circle cx="6.5" cy="6.5" r="5"/><path d="M10.5 10.5 15 15"/></svg></button></div>
+      </form>
+    </div>
+    <div class="container-fluid" id="wh_topic_body">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-12" id="wh_publication_toc">
+          <nav class="wh_publication_toc" role="navigation" aria-label="Table of Contents">
+            <ul>
+              <li class=""><span class="topicref"><span class="title"><a href="../overview.html">Add-ons</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../ai-addons.html">Artificial Intelligence</a></span></span></li>
+              <li class="active"><span class="topicref"><span class="title"><a href="../collaboration-addons.html">Collaboration</a></span></span>
+                <ul>
+                  <li class="active"><span class="topicref"><span class="title"><a href="../git-client-add-on.html">Git Client Add-on</a></span></span>
+                    <ul>
+                      <li class=""><span class="topicref"><span class="title"><a href="install-and-configure-access.html">Install and Configure Access</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="set-up-a-repository.html">Set Up a Repository</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="review-stage-commit-and-synchronize-changes.html">Review, Stage, Commit, and Synchronize Changes</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="manage-branches-tags-and-history.html">Manage Branches, Tags, and History</a></span></span></li>
+                      <li class="active"><span class="topicref"><span class="title"><a href="use-advanced-git-workflows.html">Use Advanced Git Workflows</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-interface-overview.html">Git Client Interface Overview</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="configure-the-git-client.html">Configure the Git Client</a></span></span></li>
+                      <li class=""><span class="topicref"><span class="title"><a href="git-client-actions-reference.html">Git Client Actions Reference</a></span></span></li>
+                    </ul>
+                  </li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Content Fusion Connector Add-on</span></span></span></li>
+                  <li class=""><span class="topicref"><span class="title"><span class="pending" title="Not converted yet">Oxygen Feedback Connector Add-on</span></span></span></li>
+                </ul>
+              </li>
+              <li class=""><span class="topicref"><span class="title"><a href="../conversion-addons.html">Conversions</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../dita-editing-addons.html">DITA Editing</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../terminology-addons.html">Terminology</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../translation-addons.html">Translation</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../productivity-addons.html">Productivity</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../development-addons.html">Development</a></span></span></li>
+              <li class=""><span class="topicref"><span class="title"><a href="../other-addons.html">Others</a></span></span></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-lg-7 col-md-8 col-sm-12">
+          <div class="wh_content_area">
+            <div class="wh_tools d-flex justify-content-between">
+              <nav class="wh_breadcrumb" aria-label="Breadcrumb">
+                <ol class="d-print-none"><li><span class="home"><a href="../../index.html">Home</a></span></li><li><a href="../collaboration-addons.html">Collaboration</a></li><li><a href="../git-client-add-on.html">Git Client Add-on</a></li><li class="active">Use Advanced Git Workflows</li></ol>
+              </nav>
+              <div class="wh_right_tools">
+                <div class="wh_navigation_links"><span class="navprev"><a href="manage-branches-tags-and-history.html" title="Previous topic" class="oxy-icon oxy-icon-arrow-left"></a></span><span class="navnext"><a href="git-client-interface-overview.html" title="Next topic" class="oxy-icon oxy-icon-arrow-right"></a></span></div>
+              </div>
+            </div>
+            <div class="wh_topic_content body">
+              <main role="main">
+                <article class="- topic/topic topic nested0" role="article">
+                  <h1 class="title topictitle1">Use Advanced Git Workflows</h1>
+                  <div class="body">
+                    <p class="p">Use these workflows when your repository setup or daily work needs more than basic stage, commit, push, and pull actions. These topics cover temporary shelves for changes, linked repositories, multiple working directories, and large file support.</p>
+                    <section id="stash-files" class="section">
+                      <h2 class="title sectiontitle">Stash Files</h2>
+                      <p class="p">A Git stash temporarily saves the changes in your working copy. Use a stash when you need a clean working copy for another Git operation and you want to reapply the changes later.</p>
+                      <p class="p">The toolbar includes a <span class="uicontrol">Stash</span> drop-down menu. Use <span class="uicontrol">Stash changes</span> to create a stash from the changed files in the working copy. Use <span class="uicontrol">List stashes</span> to open a dialog box that lists existing stashes. From this dialog box, you can apply or remove a stash.</p>
+                      <p class="figcap"><span class="uicontrol">Figure 25. Stashes Dialog Box</span></p>
+                      <div class="fignone"><img class="image" src="../../img/doc/p30-1.png" alt=""></div>
+                    </section>
+                    <section id="work-with-submodules" class="section">
+                      <h2 class="title sectiontitle">Work with Submodules</h2>
+                      <p class="p">When you clone a repository that contains submodules, the Git Client also initializes and clones the submodules. When you pull changes from the remote repository, the submodules are also updated. This behavior depends on the <span class="uicontrol">Update all submodules after pulling changes from the remote repository</span> option in <span class="uicontrol">Options &gt; Preferences &gt; Plugins &gt; Git Client</span>. This option is enabled by default.</p>
+                      <p class="p">When you check out a branch for a parent repository with submodules, the Git Client also performs a checkout of the submodules at the index in the parent repository to match the repository state at that time.</p>
+                      <p class="p">To open and work with a Git submodule, use <a href="git-client-actions-reference.html#advanced-repository-actions"><span class="uicontrol">Submodule</span></a> from the <img class="image inline-icon" src="../../img/doc/p30-2.png" alt=""><a href="git-client-interface-overview.html#git-staging-toolbar"><span class="uicontrol">Ellipsis</span> menu</a>  and select the submodule from the drop-down menu. If the submodule is modified and appears in the <a href="review-stage-commit-and-synchronize-changes.html#review-modified-resources"><span class="uicontrol">Unstaged files</span> area</a>, you can also use <a href="git-client-actions-reference.html#review-compare-stage-and-commit-actions"><span class="uicontrol">Open</span></a> from the context menu.</p>
+                      <p class="p">The tooltip for a modified submodule in the <span class="uicontrol">Unstaged files</span> area shows information about the currently tracked commit and the previously tracked commit.</p>
+                    </section>
+                    <section id="work-with-worktrees" class="section">
+                      <h2 class="title sectiontitle">Work with Worktrees</h2>
+                      <p class="p">Git worktrees let you check out multiple branches of a repository at the same time, each in a separate working directory. Use worktrees when you need to work on different branches without switching branches or stashing changes.</p>
+                      <p class="p">You can open a worktree in the <a href="git-client-interface-overview.html#git-staging-view"><span class="uicontrol">Git Staging</span> view</a> and work with it like a standard working copy. The Git Client add-on supports existing worktrees, but you cannot create new worktrees directly from the user interface. To create a worktree, use a terminal.</p>
+                    </section>
+                    <section id="work-with-large-files-in-git" class="section">
+                      <h2 class="title sectiontitle">Work with Large Files in Git</h2>
+                      <p class="p">Git repositories are designed to track changes to text-based files, such as source code, and are optimized for small files. Large binary files, such as image or video files, can slow down the Git repository and make version control harder. Git Large File Storage (LFS) stores and manages large files outside the repository.</p>
+                      <p class="p">To use LFS, follow the instructions at <a href="https://git-lfs.com/" target="_blank" rel="noopener">https://git-lfs.com/</a>. After you install LFS and define the tracked large files in your repository, the Git Client automatically detects and handles large files.</p>
+                      <div class="- topic/note note note_warning"><span class="note__title">Warning:</span>
+                        <div class="note__message">
+                          <p class="p">If you use a proxy, set the <code class="codeph">HTTPS_PROXY</code> environment variable for Git operations that use LFS.</p>
+                        </div>
+                      </div>
+                    </section>
+                    <section id="set-the-https-proxy-environment-variable-on-windows-from-the" class="section">
+                      <h3 class="title sectiontitle">Set the HTTPS_PROXY environment variable on Windows from the command line</h3>
+                      <pre class="pre codeblock">set HTTPS_PROXY=http://my.proxy.com:5000</pre>
+                    </section>
+                  </div>
+                </article>
+              </main>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 d-none d-lg-block">
+          <nav id="wh_topic_toc" role="navigation" class="wh_topic_toc">
+            <div class="wh_topic_label">On this page</div>
+            <ul>
+              <li><a href="#stash-files">Stash Files</a></li>
+              <li><a href="#work-with-submodules">Work with Submodules</a></li>
+              <li><a href="#work-with-worktrees">Work with Worktrees</a></li>
+              <li><a href="#work-with-large-files-in-git">Work with Large Files in Git</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <footer class="navbar-fixed-bottom wh_footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-8 text-start" id="copy">
+            <p>© 2002-2026 SyncRO Soft SRL. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../../js/site.js"></script>
+  </body>
+</html>

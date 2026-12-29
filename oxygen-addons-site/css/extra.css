@@ -1,0 +1,102 @@
+/* Local additions for the static conversion */
+:root { --wh-search-image: none; --wh-search-image-small: none; }
+body { font-family: Roboto, "Helvetica Neue", Arial, sans-serif; }
+.collapse:not(.show) { display: none; }
+@media (min-width: 768px) { .navbar-expand-md .navbar-collapse.collapse { display: flex !important; } }
+.oxy-logo { color: #fff; font-weight: 300; font-size: 1.3rem; display: inline-flex; align-items: center; gap: .4rem; }
+.wh_toggle_button { border-color: #888; }
+.wh_toggle_button .navbar-toggler-icon { filter: invert(1); }
+.wh_search_input .container { max-width: 1170px; }
+.wh_search_input .d-flex { max-width: 700px; }
+.wh_search_textfield { flex: 1 1 auto; border-radius: 5px 0 0 5px; }
+#ug-editor-name { margin-left: 0; padding-left: 0; background: none; }
+.wh_tiles { padding: 0 15px; }
+.wh_tiles .row > div { padding: 10px; }
+.wh_tile { border-radius: 4px; padding: 1.2em; height: 100%; min-height: 150px; }
+.about-link { text-align: center; margin-top: 2em; }
+.video_element { text-align: center; }
+.pending { color: var(--wh-label-color); cursor: default; }
+.wh_publication_toc ul ul { margin-left: .6em; padding-left: .6em; }
+.wh_publication_toc li.active > .topicref > .title > a { font-weight: 700; }
+.wh_child_links li { list-style: none; margin: .5em 0; }
+.wh_child_links .desc { color: var(--wh-label-color); }
+.wh_topic_content img.image { max-width: 100%; height: auto; }
+.wh_topic_content img.inline-icon { height: 1.2em; width: auto; vertical-align: text-bottom; margin: 0 .1em; }
+.wh_topic_content .fignone { margin: 1em 0; }
+.wh_topic_content pre { overflow-x: auto; }
+.wh_topic_content .table-container { overflow-x: auto; margin: 1em 0; }
+.wh_topic_content table { width: 100%; border: 1px solid var(--wh-outline-color); }
+.wh_topic_content th, .wh_topic_content td { border: 1px solid var(--wh-outline-color); padding: .4em .6em; vertical-align: top; }
+.wh_topic_content th { background: var(--wh-subtle-color); }
+.wh_topic_content div.note { margin: 1em 0; }
+.wh_topic_content section.section { margin-top: 1.5em; }
+.wh_topic_toc .wh_topic_label { font-weight: 700; margin-bottom: .5em; }
+@media (max-width: 767px) { #ug-video { position: relative; } }
+.wh_search_button:before, .wh_search_button:after { content: none !important; }
+.wh_search_input .d-flex { margin: 0; }
+.wh_header, .wh_header .container-fluid { background: #000; }
+.wh_top_menu a { text-decoration: none; }
+/* The original icon font is not available here: replace its glyphs with plain characters */
+.wh_indexterms_link a span { display: inline; color: #fff; text-transform: uppercase; font-size: .9em; }
+.wh_indexterms_link a:before { content: none !important; }
+.oxy-icon:before, .glyphicon:before { font-family: inherit !important; font-size: 1.4em; line-height: 1; }
+.oxy-icon-arrow-left:before { content: "\2190" !important; }
+.oxy-icon-arrow-right:before { content: "\2192" !important; }
+.oxy-icon-up:before { content: "\2191" !important; }
+.wh_navigation_links a { display: inline-block; padding: 0 .4em; }
+/* inline icons: about as tall as the text, never block-level */
+.wh_topic_content img.image.inline-icon { display: inline; height: 1.2em; width: auto; max-width: none; vertical-align: text-bottom; margin: 0 .15em; }
+/* notes: message is a div so that it can hold paragraphs and lists */
+div.note > .note__title { display: block; font-weight: 700; }
+div.note > div.note__message { display: block; padding-top: .5em; }
+div.note__message > :first-child { margin-top: 0; }
+div.note__message > :last-child { margin-bottom: 0; }
+div.note__message ul, div.note__message ol { margin-bottom: 0; }
+
+/* leave room for the note icon (the site's own rule is [dir=ltr] div.note) */
+.wh_topic_content div.note { padding: .75em .75em .75em 3em; background-position: .6em .7em; }
+/* the "Install" drag-and-drop button is drawn in the PDF as a paragraph inside a light grey box */
+.wh_topic_content p.boxed { display: inline-block; border: 1.5px solid #cbcbcb; padding: .15em .6em .15em .35em; margin: .4em 0; }
+/* bullet lists are tight; ordered lists (steps) keep the paragraph spacing */
+.wh_topic_content ul.ul { margin-bottom: 14px; }
+.wh_topic_content ul.ul > li > p.p:last-child,
+.wh_topic_content ul.ul > li > ul.ul:last-child,
+.wh_topic_content ul.ul > li > ol.ol:last-child { margin-bottom: 0; }
+.wh_topic_content ol.ol > li > ul.ul:last-child { margin-bottom: 14px; }
+
+/* note icons cropped from the PDF */
+div.note.note_attention { background-image: url(../img/note-attention.png); background-size: 1.6em auto; }
+div.note.note_compatibility { background-image: url(../img/note-compatibility.png); background-size: 1.6em auto; }
+div.note.note_important { background-image: url(../img/note-important.png); background-size: 1.6em auto; }
+div.note.note_note { background-image: url(../img/note-note.png); background-size: 1.6em auto; }
+div.note.note_tip { background-image: url(../img/note-tip.png); background-size: 1.6em auto; }
+div.note.note_warning { background-image: url(../img/note-warning.png); background-size: 1.6em auto; }
+
+/* from the site's inline stylesheet */
+
+    .vcontent .square { overflow-y: inherit; }
+    #ug-video{min-height: 201px; position: relative !important; top: -10px;}
+    .wh_tiles { margin-top: 1em}
+    .video_element { flex: 1 0 auto; }
+    @media (max-width: 1199px ){    
+      #ug-video{
+        min-height: 241px;
+      }
+    }
+    @media only screen and (max-width: 767px) {
+      #ug-video {
+        min-height: 520px;
+      }
+    }
+
+  div.ug-video-chemistry{
+    display:block !important;
+    background-color: #e9fcff;
+  }
+
+  div.ug-video-feedback{
+    display:block !important;
+    background-color: #fff3e4;
+  }
+
+
